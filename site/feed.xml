@@ -5,8 +5,17 @@
   <subtitle>Bản tin tiếng Việt về các repo nổi bật nhất trên GitHub mỗi tuần: để làm gì, use case.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://sontvwork.github.io/weekly-trending/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://sontvwork.github.io/weekly-trending/"/>
-  <updated>2026-11-22T12:00:00Z</updated>
+  <updated>2026-11-29T12:00:00Z</updated>
   <author><name>Weekly Trending</name></author>
+  <entry>
+    <id>https://sontvwork.github.io/weekly-trending/2026-11-29/</id>
+    <title>Top 10 GitHub Trending · 23/11 – 29/11/2026</title>
+    <link rel="alternate" type="text/html" href="https://sontvwork.github.io/weekly-trending/2026-11-29/"/>
+    <published>2026-11-29T12:00:00Z</published>
+    <updated>2026-11-29T12:00:00Z</updated>
+    <summary type="text">🧰 chrome-devtools-mcp: cho coding agent điều khiển Chrome thật, ghi trace hiệu năng, đọc console và network để tự debug trang web · 🔎 last30days-skill: tìm một chủ đề trên Reddit, X, YouTube, Hacker News cùng lúc, xếp hạng theo mức tương tác thật · 🤖 nod: trợ lý AI chạy trên máy bạn, làm việc vặt trên web và app, hỏi trước khi đổi dữ liệu</summary>
+    <content type="html">&lt;p&gt;🧰 chrome-devtools-mcp: cho coding agent điều khiển Chrome thật, ghi trace hiệu năng, đọc console và network để tự debug trang web&lt;br&gt;🔎 last30days-skill: tìm một chủ đề trên Reddit, X, YouTube, Hacker News cùng lúc, xếp hạng theo mức tương tác thật&lt;br&gt;🤖 nod: trợ lý AI chạy trên máy bạn, làm việc vặt trên web và app, hỏi trước khi đổi dữ liệu&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/backnotprop/plannotator&quot;&gt;backnotprop/plannotator&lt;/a&gt; — Bình luận thẳng lên kế hoạch và code của AI agent rồi gửi lại một cú bấm&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/google-labs-code/stitch-skills&quot;&gt;google-labs-code/stitch-skills&lt;/a&gt; — Dạy coding agent đi từ ý tưởng giao diện đến code React chạy được&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/GoogleChrome/modern-web-guidance-src&quot;&gt;GoogleChrome/modern-web-guidance-src&lt;/a&gt; — Dạy coding agent viết web theo chuẩn mới thay vì thói quen cũ&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/n8n-io/nod&quot;&gt;n8n-io/nod&lt;/a&gt; — Trợ lý AI có máy tính riêng, làm việc vặt thay bạn nhưng hỏi trước khi hành động&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/alibaba/open-code-review&quot;&gt;alibaba/open-code-review&lt;/a&gt; — Reviewer AI từng phục vụ nội bộ Alibaba, chỉ đúng dòng code có lỗi&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/mvanhorn/last30days-skill&quot;&gt;mvanhorn/last30days-skill&lt;/a&gt; — Hỏi một câu, nhận bản tóm tắt điều cộng đồng mạng nói về nó tháng này&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/ChromeDevTools/chrome-devtools-mcp&quot;&gt;ChromeDevTools/chrome-devtools-mcp&lt;/a&gt; — Cho AI agent một bộ DevTools thật để tự mở, soi và sửa trang web&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/tradermonty/claude-trading-skills&quot;&gt;tradermonty/claude-trading-skills&lt;/a&gt; — Biến Claude thành trợ lý giúp nhà đầu tư giữ kỷ luật, không phải thầy bói mua bán&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/ag-ui-protocol/ag-ui&quot;&gt;ag-ui-protocol/ag-ui&lt;/a&gt; — Một ổ cắm chung để agent AI nói chuyện với giao diện của bạn&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/meta/astryx&quot;&gt;meta/astryx&lt;/a&gt; — Bộ linh kiện giao diện từ Meta mà người và AI cùng dùng một cách&lt;/li&gt;&lt;/ol&gt;</content>
+  </entry>
   <entry>
     <id>https://sontvwork.github.io/weekly-trending/2026-11-22/</id>
     <title>Top 10 GitHub Trending · 16/11 – 22/11/2026</title>

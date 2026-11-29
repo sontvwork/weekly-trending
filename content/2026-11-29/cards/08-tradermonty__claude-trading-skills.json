@@ -1,0 +1,16 @@
+{
+  "repo": "tradermonty/claude-trading-skills",
+  "tagline": "Biến Claude thành trợ lý giúp nhà đầu tư giữ kỷ luật, không phải thầy bói mua bán",
+  "summary": [
+    "🧰 Một bộ skill cho Claude (Claude Code, Claude web app) giúp nhà đầu tư cá nhân rà thị trường, tính rủi ro, ghi nhật ký giao dịch",
+    "🧭 Không giao quyết định mua bán cho AI: kết quả luôn để người duyệt, công cụ không tự đặt lệnh",
+    "🆓 Có lộ trình khởi đầu không cần API trả phí, chạy bằng CSV công khai, ảnh chart và file cục bộ",
+    "📚 Mỗi quy trình có manifest ghi rõ skill nào chạy theo thứ tự nào, kèm ví dụ đầu ra dữ liệu giả"
+  ],
+  "use_cases": [
+    "☀️ Mỗi sáng ít thời gian: kiểm tra thị trường nhanh để biết nên mở thêm vị thế hay giữ tiền mặt",
+    "🛡️ Sắp vào lệnh swing: để cổng kỷ luật và công cụ tính size chặn lệnh quá lớn hoặc vào vì nóng ruột",
+    "📝 Cuối tuần hoặc cuối tháng: xem lại các lệnh đã đóng để rút bài học và chỉnh quy tắc"
+  ],
+  "refs": []
+}

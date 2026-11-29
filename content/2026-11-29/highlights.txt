@@ -1,0 +1,3 @@
+🧰 chrome-devtools-mcp: cho coding agent điều khiển Chrome thật, ghi trace hiệu năng, đọc console và network để tự debug trang web
+🔎 last30days-skill: tìm một chủ đề trên Reddit, X, YouTube, Hacker News cùng lúc, xếp hạng theo mức tương tác thật
+🤖 nod: trợ lý AI chạy trên máy bạn, làm việc vặt trên web và app, hỏi trước khi đổi dữ liệu

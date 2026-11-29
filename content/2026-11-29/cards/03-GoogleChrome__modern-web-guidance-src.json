@@ -1,0 +1,16 @@
+{
+  "repo": "GoogleChrome/modern-web-guidance-src",
+  "tagline": "Dạy coding agent viết web theo chuẩn mới thay vì thói quen cũ",
+  "summary": [
+    "🧭 Một bộ skill giúp coding agent viết code web theo cách hiện đại của trình duyệt mà bạn không phải nhắc lại từng lần.",
+    "🕰️ Agent hay viết kiểu cũ vì dữ liệu huấn luyện đầy code lỗi thời, nên dễ sinh JavaScript cồng kềnh cho việc trình duyệt đã làm sẵn.",
+    "✂️ Hướng dẫn được thiết kế gọn token: chạy eval rồi cắt phần mô hình vốn đã biết.",
+    "🤝 Do các nhóm Chrome, Edge, Firefox và MDN cùng đỡ đầu với cộng đồng phát triển web."
+  ],
+  "use_cases": [
+    "🪟 Nhờ agent làm dialog, tooltip hay popover: nó dùng API gốc của trình duyệt thay vì kéo thư viện nặng",
+    "🔍 Có codebase web cũ cần dọn: quét ra các đoạn dùng mẫu lỗi thời để hiện đại hoá dần",
+    "⚡ Đang tối ưu hiệu năng, khả năng truy cập: agent được nhắc ưu tiên giải pháp ở tầng nền tảng web"
+  ],
+  "refs": []
+}

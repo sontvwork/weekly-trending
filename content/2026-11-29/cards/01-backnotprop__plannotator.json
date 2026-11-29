@@ -1,0 +1,16 @@
+{
+  "repo": "backnotprop/plannotator",
+  "tagline": "Bình luận thẳng lên kế hoạch và code của AI agent rồi gửi lại một cú bấm",
+  "summary": [
+    "🧭 Một công cụ chạy trên trình duyệt giúp bạn duyệt kế hoạch và code của agent (Claude Code, Codex, Gemini CLI) rồi gửi phản hồi ngược lại ngay.",
+    "🔌 Cắm thẳng vào agent qua plugin và hook: agent đưa ra kế hoạch hoặc làm xong là giao diện tự mở ra cho bạn.",
+    "📥 Có Inbox gom câu hỏi và kết quả từ nhiều agent vào một cửa sổ, không giữ phiên của agent chờ bạn.",
+    "🖥️ Chạy local, có thể tắt chia sẻ link bằng một biến môi trường."
+  ],
+  "use_cases": [
+    "📝 Agent vừa đưa ra kế hoạch dài: bôi đen từng đoạn, bình luận, duyệt hoặc từ chối để nó sửa lại",
+    "🔍 Có PR hoặc thay đổi lớn cần xem: comment trên diff, hoặc để agent xếp thành từng chương",
+    "👥 Muốn đồng đội góp ý kế hoạch: gửi link, họ ghi chú rồi bạn nhập phản hồi cho agent"
+  ],
+  "refs": []
+}

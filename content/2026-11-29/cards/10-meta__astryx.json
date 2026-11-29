@@ -1,0 +1,16 @@
+{
+  "repo": "meta/astryx",
+  "tagline": "Bộ linh kiện giao diện từ Meta mà người và AI cùng dùng một cách",
+  "summary": [
+    "🧩 Một design system mã nguồn mở giúp bạn và AI agent dựng giao diện React đồng bộ mà không cần plugin build hay thư viện style riêng",
+    "🏢 Lớn lên trong Meta suốt tám năm, từng là design system dùng nhiều nhất công ty, nay có hơn 150 component đủ dùng",
+    "🎨 Đổi theme chỉ bằng ghi đè biến CSS, muốn sâu hơn thì lấy nguyên mã nguồn component về dự án để tự sửa",
+    "📖 API, tài liệu và CLI thiết kế chung, nên AI đọc cùng một nguồn với bạn thay vì đoán mò"
+  ],
+  "use_cases": [
+    "🚀 Mới dựng sản phẩm React và cần bộ giao diện có dark mode, dễ tiếp cận: cài về là dùng",
+    "🤖 Để coding agent viết UI: chạy `init` một lần, hướng dẫn được lưu vào `AGENTS.md`/`CLAUDE.md` để agent bám theo",
+    "🖌️ Designer muốn mang thương hiệu riêng vào mà không fork hay bọc lại component: ghi đè theme là xong"
+  ],
+  "refs": []
+}

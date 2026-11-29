@@ -1,0 +1,16 @@
+{
+  "repo": "ag-ui-protocol/ag-ui",
+  "tagline": "Một ổ cắm chung để agent AI nói chuyện với giao diện của bạn",
+  "summary": [
+    "🔌 Một giao thức mở giúp agent AI nói chuyện với ứng dụng của bạn (LangChain, CrewAI, Mastra) mà không phải tự nối dây riêng cho từng framework",
+    "📡 Agent phát ra dòng sự kiện có kiểu rõ ràng, client nào cũng hiển thị được, dù agent viết bằng framework nào",
+    "🧩 Cùng một agent chạy được trên web, mobile, terminal hay Slack mà không phải viết lại phần kết nối",
+    "📦 Có SDK TypeScript, Python, .NET và bản đặc tả 1.0 đã chốt, tương thích ngược với bản 0.x"
+  ],
+  "use_cases": [
+    "💬 Đang làm chatbot mà agent gọi tool giữa chừng, cần hiện chữ chạy từng token: dùng một luồng sự kiện chuẩn",
+    "✋ Agent sắp làm việc nhạy cảm: dừng lại cho người dùng duyệt, sửa hoặc từ chối rồi mới chạy tiếp",
+    "🔄 Muốn đổi framework agent mà giữ nguyên giao diện: phía client không phải sửa gì"
+  ],
+  "refs": []
+}

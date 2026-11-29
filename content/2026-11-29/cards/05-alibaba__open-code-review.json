@@ -1,0 +1,16 @@
+{
+  "repo": "alibaba/open-code-review",
+  "tagline": "Reviewer AI từng phục vụ nội bộ Alibaba, chỉ đúng dòng code có lỗi",
+  "summary": [
+    "🔍 Một công cụ CLI giúp bạn review code bằng AI, bình luận tới từng dòng, dùng với model tự cấu hình hoặc trong coding agent (Claude Code, Codex, Cursor)",
+    "🧱 Khâu không được sai như chọn file, gom file liên quan, khớp quy tắc do code cứng lo; AI chỉ quyết định phần cần linh hoạt",
+    "🎯 Tác giả đánh đổi có chủ đích: ít báo nhầm hơn agent đa dụng, đổi lại có thể bỏ sót nhiều hơn",
+    "🤝 Không có API key riêng vẫn dùng được: để chính coding agent của bạn đi review theo quy trình của công cụ"
+  ],
+  "use_cases": [
+    "🚦 PR lớn nhiều file, agent đa dụng hay xem sót: chạy `ocr review` để duyệt có hệ thống",
+    "🧭 Mới nhận codebase lạ, chưa có diff để xem: `ocr scan` đọc cả thư mục và soi lỗi",
+    "⚙️ Muốn chặn lỗi ngay trong pipeline: gắn vào GitHub Actions, GitLab CI hoặc Gerrit để review mỗi lần đẩy code"
+  ],
+  "refs": []
+}

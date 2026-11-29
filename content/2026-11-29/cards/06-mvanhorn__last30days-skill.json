@@ -1,0 +1,15 @@
+{
+  "repo": "mvanhorn/last30days-skill",
+  "tagline": "Hỏi một câu, nhận bản tóm tắt điều cộng đồng mạng nói về nó tháng này",
+  "summary": [
+    "🔎 Một skill giúp AI agent (Claude Code, Codex, Cursor) tìm một chủ đề trên Reddit, X, YouTube, Hacker News cùng lúc, khỏi tự lục từng nơi",
+    "📊 Kết quả xếp hạng theo mức độ tương tác thật như upvote, like và tiền cược trên Polymarket, không theo biên tập viên hay SEO",
+    "🆓 Reddit, Hacker News, Polymarket và GitHub dùng được ngay không cần cấu hình; muốn thêm nguồn thì mang API key của bạn vào"
+  ],
+  "use_cases": [
+    "🤝 Mai họp với một người hoặc công ty: biết họ đang làm gì trong 30 ngày qua, thứ LinkedIn không có",
+    "🧭 Muốn nắm xu hướng mới trong AI hay so sánh vài công cụ: xem cộng đồng đang tranh luận gì",
+    "✈️ Sắp đi du lịch hoặc có thứ vừa ra mắt: đọc nhanh người thật nói gì thay vì lướt từng diễn đàn"
+  ],
+  "refs": []
+}

@@ -1,0 +1,16 @@
+{
+  "repo": "ChromeDevTools/chrome-devtools-mcp",
+  "tagline": "Cho AI agent một bộ DevTools thật để tự mở, soi và sửa trang web",
+  "summary": [
+    "🧰 Một MCP server và CLI giúp coding agent (Claude, Cursor, Copilot) điều khiển và soi một trình duyệt Chrome đang chạy thật như bạn dùng DevTools.",
+    "⚡ Ghi trace hiệu năng rồi rút ra gợi ý cụ thể, thay vì để agent đoán mò lý do trang chậm.",
+    "🐞 Đọc được request mạng, ảnh chụp màn hình và log console kèm stack trace đã map về source gốc.",
+    "🎓 Kèm sẵn các skill dạy agent cách debug cookie, accessibility, LCP và memory leak."
+  ],
+  "use_cases": [
+    "🐢 Trang web load chậm mà chưa rõ vì sao: nhờ agent ghi trace và chỉ ra điểm nghẽn",
+    "🔧 Vừa sửa code xong: để agent tự mở Chrome, bấm thử và kiểm tra console, network xem còn lỗi không",
+    "🧠 Nghi ngờ memory leak hoặc lỗi cookie, đăng nhập: dùng skill có sẵn để agent lần ra nguyên nhân"
+  ],
+  "refs": []
+}

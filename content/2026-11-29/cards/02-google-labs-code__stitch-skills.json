@@ -1,0 +1,16 @@
+{
+  "repo": "google-labs-code/stitch-skills",
+  "tagline": "Dạy coding agent đi từ ý tưởng giao diện đến code React chạy được",
+  "summary": [
+    "🎨 Một bộ skill giúp coding agent (Claude Code, Cursor, Gemini CLI) vẽ giao diện trên Google Stitch rồi chuyển thành code, mà bạn chỉ cần ra lệnh bằng lời.",
+    "🧩 Chia thành ba gói cài riêng: thiết kế, build code và tiện ích, cần gì lấy nấy.",
+    "📐 Dùng file DESIGN.md làm \"sổ tay phong cách\" để màu sắc, chữ nghĩa nhất quán giữa các màn hình.",
+    "🔌 Theo chuẩn mở Agent Skills và chạy qua Stitch MCP server, nên không gắn chặt vào một agent."
+  ],
+  "use_cases": [
+    "🚀 Có ý tưởng app nhưng chưa có thiết kế: mô tả bằng lời, agent tạo màn hình và các biến thể",
+    "⚛️ Đã chốt màn hình trên Stitch: biến thẳng thành component React hoặc React Native",
+    "🔄 Có sẵn frontend đang chạy: đưa lên Stitch để thiết kế lại và rút ra DESIGN.md"
+  ],
+  "refs": []
+}

@@ -1,0 +1,16 @@
+{
+  "repo": "n8n-io/nod",
+  "tagline": "Trợ lý AI có máy tính riêng, làm việc vặt thay bạn nhưng hỏi trước khi hành động",
+  "summary": [
+    "🤖 Một trợ lý AI cá nhân giúp bạn xử lý việc vặt trên web và app (Gmail, Slack, Notion) mà chạy trên máy bạn, với model bạn chọn",
+    "🛡️ Việc gì có thể thay đổi dữ liệu mà bạn chưa cho phép thì nó dừng lại chờ bạn gật đầu, mọi hành động đều được ghi lại",
+    "🔐 Mật khẩu, mã xác thực, thẻ được nhập kín trên website qua Vault, không đưa cho model",
+    "🧠 Có trí nhớ xem được, sửa được, xoá được từng ghi chú, và học cách viết thư giống giọng bạn"
+  ],
+  "use_cases": [
+    "🧾 Hoá đơn còn chưa được trả: giao cho nó theo đuổi đến khi tiền về",
+    "📞 Sắp họp với khách: mỗi sáng nhận bản tóm tắt một trang từ tin nhắn, lịch và tin mới về khách",
+    "✂️ Quên huỷ gói dùng thử: nhờ nó vào đúng website huỷ giúp, trước khi bị tính tiền"
+  ],
+  "refs": []
+}
