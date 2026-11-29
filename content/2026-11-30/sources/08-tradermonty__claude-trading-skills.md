@@ -5,10 +5,10 @@
 - URL: https://github.com/tradermonty/claude-trading-skills
 - Mô tả trên GitHub: Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
 - Ngôn ngữ chính: Python
-- Tổng sao: 8885
+- Tổng sao: 8988
 - Sao tăng trong tuần: 1279
-- Fork: 1580
-- Lấy lúc (UTC): 2026-11-29T09:29:38Z
+- Fork: 1591
+- Lấy lúc (UTC): 2026-11-29T18:53:53Z
 - README: README.md (44461 ký tự, đã cắt còn 30000)
 
 ======== README (nguyên văn) ========

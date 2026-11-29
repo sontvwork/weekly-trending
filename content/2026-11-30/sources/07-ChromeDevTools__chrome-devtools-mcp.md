@@ -5,10 +5,10 @@
 - URL: https://github.com/ChromeDevTools/chrome-devtools-mcp
 - Mô tả trên GitHub: Chrome DevTools for coding agents
 - Ngôn ngữ chính: TypeScript
-- Tổng sao: 59758
+- Tổng sao: 59811
 - Sao tăng trong tuần: 1105
-- Fork: 4847
-- Lấy lúc (UTC): 2026-11-29T09:29:38Z
+- Fork: 4853
+- Lấy lúc (UTC): 2026-11-29T18:53:53Z
 - README: README.md (9791 ký tự)
 
 ======== README (nguyên văn) ========

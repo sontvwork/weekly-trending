@@ -5,10 +5,10 @@
 - URL: https://github.com/n8n-io/nod
 - Mô tả trên GitHub: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
 - Ngôn ngữ chính: TypeScript
-- Tổng sao: 5020
+- Tổng sao: 5180
 - Sao tăng trong tuần: 1695
-- Fork: 738
-- Lấy lúc (UTC): 2026-11-29T09:29:38Z
+- Fork: 760
+- Lấy lúc (UTC): 2026-11-29T18:53:53Z
 - README: README.md (19274 ký tự)
 
 ======== README (nguyên văn) ========

@@ -5,10 +5,10 @@
 - URL: https://github.com/backnotprop/plannotator
 - Mô tả trên GitHub: The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
 - Ngôn ngữ chính: TypeScript
-- Tổng sao: 15613
+- Tổng sao: 15667
 - Sao tăng trong tuần: 1487
-- Fork: 1489
-- Lấy lúc (UTC): 2026-11-29T09:29:38Z
+- Fork: 1494
+- Lấy lúc (UTC): 2026-11-29T18:53:53Z
 - README: README.md (29467 ký tự)
 
 ======== README (nguyên văn) ========

@@ -5,10 +5,10 @@
 - URL: https://github.com/ag-ui-protocol/ag-ui
 - Mô tả trên GitHub: AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 - Ngôn ngữ chính: TypeScript
-- Tổng sao: 22109
+- Tổng sao: 22146
 - Sao tăng trong tuần: 1105
-- Fork: 2200
-- Lấy lúc (UTC): 2026-11-29T09:29:38Z
+- Fork: 2204
+- Lấy lúc (UTC): 2026-11-29T18:53:53Z
 - README: README.md (19417 ký tự)
 
 ======== README (nguyên văn) ========

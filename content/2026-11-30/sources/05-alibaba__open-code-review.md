@@ -5,10 +5,10 @@
 - URL: https://github.com/alibaba/open-code-review
 - Mô tả trên GitHub: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
 - Ngôn ngữ chính: Go
-- Tổng sao: 57134
+- Tổng sao: 57214
 - Sao tăng trong tuần: 2117
-- Fork: 4728
-- Lấy lúc (UTC): 2026-11-29T09:29:38Z
+- Fork: 4732
+- Lấy lúc (UTC): 2026-11-29T18:53:53Z
 - README: README.md (16589 ký tự)
 
 ======== README (nguyên văn) ========

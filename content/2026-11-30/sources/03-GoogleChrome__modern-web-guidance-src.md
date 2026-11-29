@@ -5,10 +5,10 @@
 - URL: https://github.com/GoogleChrome/modern-web-guidance-src
 - Mô tả trên GitHub: Keep your coding agent up to date with the latest web best practices
 - Ngôn ngữ chính: TypeScript
-- Tổng sao: 11670
+- Tổng sao: 11729
 - Sao tăng trong tuần: 1866
-- Fork: 854
-- Lấy lúc (UTC): 2026-11-29T09:29:38Z
+- Fork: 860
+- Lấy lúc (UTC): 2026-11-29T18:53:53Z
 - README: README.md (111815 ký tự, đã cắt còn 30000)
 
 ======== README (nguyên văn) ========

@@ -5,10 +5,10 @@
 - URL: https://github.com/google-labs-code/stitch-skills
 - Mô tả trên GitHub: A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 - Ngôn ngữ chính: TypeScript
-- Tổng sao: 14013
+- Tổng sao: 14208
 - Sao tăng trong tuần: 2587
-- Fork: 1730
-- Lấy lúc (UTC): 2026-11-29T09:29:38Z
+- Fork: 1748
+- Lấy lúc (UTC): 2026-11-29T18:53:53Z
 - README: README.md (11128 ký tự)
 
 ======== README (nguyên văn) ========

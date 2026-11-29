@@ -5,10 +5,10 @@
 - URL: https://github.com/meta/astryx
 - Mô tả trên GitHub: An open source design system that's fully customizable and agent ready
 - Ngôn ngữ chính: TypeScript
-- Tổng sao: 33755
+- Tổng sao: 33838
 - Sao tăng trong tuần: 2042
-- Fork: 2635
-- Lấy lúc (UTC): 2026-11-29T09:29:38Z
+- Fork: 2641
+- Lấy lúc (UTC): 2026-11-29T18:53:53Z
 - README: README.md (9513 ký tự)
 
 ======== README (nguyên văn) ========

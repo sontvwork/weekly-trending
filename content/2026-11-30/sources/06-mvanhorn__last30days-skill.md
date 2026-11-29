@@ -5,10 +5,10 @@
 - URL: https://github.com/mvanhorn/last30days-skill
 - Mô tả trên GitHub: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
 - Ngôn ngữ chính: Python
-- Tổng sao: 77044
+- Tổng sao: 77337
 - Sao tăng trong tuần: 5043
-- Fork: 6903
-- Lấy lúc (UTC): 2026-11-29T09:29:38Z
+- Fork: 6945
+- Lấy lúc (UTC): 2026-11-29T18:53:53Z
 - README: README.md (36036 ký tự, đã cắt còn 30000)
 
 ======== README (nguyên văn) ========
