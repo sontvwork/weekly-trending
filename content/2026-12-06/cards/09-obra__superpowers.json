@@ -1,0 +1,16 @@
+{
+  "repo": "obra/superpowers",
+  "tagline": "Dạy coding agent hỏi kỹ, lên kế hoạch và viết test trước khi code",
+  "summary": [
+    "🧠 Một bộ kỹ năng giúp coding agent (Claude Code, Codex, Cursor, Gemini CLI) làm việc như kỹ sư có quy trình mà bạn không phải nhắc từng bước",
+    "🗣️ Thay vì lao vào code, agent hỏi lại bạn thật sự muốn gì rồi đưa thiết kế từng đoạn ngắn để bạn duyệt",
+    "🧪 Kỷ luật test trước nghiêm ngặt: viết test cho fail rồi mới code, code viết trước test sẽ bị xoá",
+    "⏱️ Có kế hoạch đã duyệt, agent có thể tự làm vài tiếng liền không chệch hướng, mỗi phần việc đều được review"
+  ],
+  "use_cases": [
+    "😩 Agent hay hiểu sai ý rồi sửa mãi: bắt nó hỏi rõ và chốt thiết kế trước khi viết dòng nào",
+    "🌙 Có tính năng lớn muốn giao trọn cho agent: duyệt kế hoạch xong để nó tự làm, tự test, tự review",
+    "🐛 Gặp bug khó mà agent cứ đoán mò: buộc nó lần ra nguyên nhân gốc và kiểm chứng trước khi báo xong"
+  ],
+  "refs": []
+}

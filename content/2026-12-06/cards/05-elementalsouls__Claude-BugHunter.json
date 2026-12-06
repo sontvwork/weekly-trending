@@ -1,0 +1,16 @@
+{
+  "repo": "elementalsouls/Claude-BugHunter",
+  "tagline": "Biến AI agent thành đồng đội săn lỗi bảo mật, biết luật chơi và biết giới hạn",
+  "summary": [
+    "🕵️ Một bộ skill giúp coding agent (Claude Code, Codex CLI, OpenCode) săn lỗi bảo mật như chuyên gia lâu năm mà chỉ cần bạn nói bằng lời thường",
+    "📚 Kiến thức đúc kết từ 681 báo cáo lỗi đã công bố trên HackerOne, nên agent biết những chuỗi khai thác từng được trả thưởng thật",
+    "🚦 Có chốt kiểm 7 câu hỏi trước khi nộp, buộc xác nhận mục tiêu nằm trong phạm vi được phép thử",
+    "🧭 Nói thẳng giới hạn: chỉ lo bề mặt tấn công nhìn thấy từ internet, không đụng tới mạng nội bộ hay mã độc"
+  ],
+  "use_cases": [
+    "🎯 Đang săn bug bounty trên HackerOne hay Bugcrowd: nhờ agent dò mục tiêu, chọn chỗ dễ có lỗi rồi soạn báo cáo",
+    "🏢 Được thuê tấn công thử doanh nghiệp từ bên ngoài: tra sẵn chuỗi khai thác CVE mới cho M365, Okta, VPN",
+    "📝 Sắp nộp báo cáo lỗi: thẩm định lại mức độ nghiêm trọng, che cookie và dữ liệu cá nhân trong ảnh chụp"
+  ],
+  "refs": []
+}

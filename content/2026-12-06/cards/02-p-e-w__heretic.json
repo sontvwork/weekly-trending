@@ -1,0 +1,17 @@
+{
+  "repo": "p-e-w/heretic",
+  "tagline": "Chỉnh lại tính nết của LLM ngay trên máy chơi game, không cần huấn luyện lại",
+  "summary": [
+    "🧪 Một công cụ dòng lệnh giúp bạn \"nắn\" lại cách một mô hình ngôn ngữ cư xử mà không phải huấn luyện lại tốn kém",
+    "🚫 Mặc định nó gỡ kiểm duyệt, tức bớt từ chối trả lời; đổi file cấu hình là giảm văn rập khuôn, bớt nịnh hay trả lời ngắn hơn",
+    "🎮 Không cần hiểu bên trong mô hình: một lệnh là chạy, cả quá trình gói gọn trong một buổi chiều trên PC chơi game",
+    "📏 Có benchmark độc lập so sánh với các công cụ abliteration khác, và mô hình đã chỉnh có thể tái tạo lại từ một file manifest nhỏ",
+    "📦 Lưu ý: repo đã được tác giả lưu trữ (archived), không còn nhận thay đổi mới"
+  ],
+  "use_cases": [
+    "🔓 Mô hình open-weight cứ từ chối câu hỏi hợp lý: gỡ bớt kiểm duyệt rồi chat thử ngay",
+    "✂️ Chán AI trả lời dài dòng, nịnh nọt: chọn cấu hình có sẵn để chỉnh lại giọng điệu",
+    "🔬 Nghiên cứu cách điều khiển hành vi LLM: tự viết scorer plugin để tối ưu theo tiêu chí riêng"
+  ],
+  "refs": []
+}

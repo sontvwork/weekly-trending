@@ -1,0 +1,16 @@
+{
+  "repo": "google-labs-code/stitch-skills",
+  "tagline": "Cho coding agent cầm bút thiết kế giao diện rồi tự chuyển thành code",
+  "summary": [
+    "🎨 Một bộ skill giúp coding agent (Claude Code, Cursor, Codex, Antigravity) thiết kế giao diện trên Google Stitch rồi chuyển thành code mà không rời khung chat",
+    "🔁 Đi được cả hai chiều: biến code frontend có sẵn thành bản thiết kế, hoặc biến màn hình Stitch thành component React, React Native",
+    "📐 Giữ giao diện đồng bộ nhờ file DESIGN.md, như một cuốn \"sổ tay phong cách\" chung cho cả người lẫn agent",
+    "🧩 Gói 16 skill vào 3 plugin, cài bằng một lệnh `npx skills` và theo chuẩn mở Agent Skills"
+  ],
+  "use_cases": [
+    "💡 Có ý tưởng app mà không biết thiết kế: tả bằng lời, để agent dựng màn hình rồi xuất ra code React",
+    "🏚️ App cũ cần làm mới giao diện: đẩy code hiện có lên Stitch, chỉnh trực quan rồi đồng bộ lại",
+    "🎬 Sắp demo sản phẩm cho khách: tạo video walkthrough từ dự án Stitch mà không cần dựng phim"
+  ],
+  "refs": []
+}

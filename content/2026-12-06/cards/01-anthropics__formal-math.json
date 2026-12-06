@@ -1,0 +1,15 @@
+{
+  "repo": "anthropics/formal-math",
+  "tagline": "Những chứng minh toán học táo bạo, viết lại để máy soát từng bước",
+  "summary": [
+    "📐 Một kho chứng minh toán học giúp bạn kiểm chứng các định lý lớn mà không cần tin lời tác giả, vì máy đã soát từng bước",
+    "🧠 Có cả tuyên bố táo bạo do Claude viết bài báo: bác bỏ Exponential Time Hypothesis, chứng minh VP ≠ VNP",
+    "✅ Chứng minh viết bằng Lean 4, chỉ đạt khi build thành công, không còn bước bỏ dở (`sorry`) và qua bộ kiểm tra độc lập của Palomar"
+  ],
+  "use_cases": [
+    "🔍 Còn ngờ một định lý lớn vừa công bố: tự build lại xem máy có chấp nhận không",
+    "🧩 Muốn đưa chứng minh của mình lên Palomar: tham khảo cấu trúc Challenge, Solution và cấu hình comparator mẫu",
+    "📚 Đang học Lean và Mathlib: xem định lý thật được viết thành mã ra sao"
+  ],
+  "refs": []
+}

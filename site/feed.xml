@@ -5,8 +5,17 @@
   <subtitle>Bản tin tiếng Việt về các repo nổi bật nhất trên GitHub mỗi tuần: để làm gì, use case.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://sontvwork.github.io/weekly-trending/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://sontvwork.github.io/weekly-trending/"/>
-  <updated>2026-11-29T12:00:00Z</updated>
+  <updated>2026-12-06T12:00:00Z</updated>
   <author><name>Weekly Trending</name></author>
+  <entry>
+    <id>https://sontvwork.github.io/weekly-trending/2026-12-06/</id>
+    <title>Top 10 GitHub Trending · 30/11 – 06/12/2026</title>
+    <link rel="alternate" type="text/html" href="https://sontvwork.github.io/weekly-trending/2026-12-06/"/>
+    <published>2026-12-06T12:00:00Z</published>
+    <updated>2026-12-06T12:00:00Z</updated>
+    <summary type="text">📐 formal-math: kho chứng minh Lean 4 cho các định lý lớn, máy soát từng bước, khỏi phải tin lời tác giả · 🐋 orca: IDE điều phối cả đội coding agent chạy song song, dùng luôn gói Claude Code, Codex sẵn có · 🕵️ Claude-BugHunter: bộ skill biến Claude Code, Codex CLI thành thợ săn lỗi bảo mật, ra lệnh bằng lời thường</summary>
+    <content type="html">&lt;p&gt;📐 formal-math: kho chứng minh Lean 4 cho các định lý lớn, máy soát từng bước, khỏi phải tin lời tác giả&lt;br&gt;🐋 orca: IDE điều phối cả đội coding agent chạy song song, dùng luôn gói Claude Code, Codex sẵn có&lt;br&gt;🕵️ Claude-BugHunter: bộ skill biến Claude Code, Codex CLI thành thợ săn lỗi bảo mật, ra lệnh bằng lời thường&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/anthropics/formal-math&quot;&gt;anthropics/formal-math&lt;/a&gt; — Những chứng minh toán học táo bạo, viết lại để máy soát từng bước&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/p-e-w/heretic&quot;&gt;p-e-w/heretic&lt;/a&gt; — Chỉnh lại tính nết của LLM ngay trên máy chơi game, không cần huấn luyện lại&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/VoltAgent/awesome-design-md&quot;&gt;VoltAgent/awesome-design-md&lt;/a&gt; — Mượn gu thiết kế của các thương hiệu lớn để AI dựng giao diện đẹp và đồng bộ&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/mvanhorn/last30days-skill&quot;&gt;mvanhorn/last30days-skill&lt;/a&gt; — Biết người thật đang nói gì về bất kỳ chủ đề nào trong tháng qua&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/elementalsouls/Claude-BugHunter&quot;&gt;elementalsouls/Claude-BugHunter&lt;/a&gt; — Biến AI agent thành đồng đội săn lỗi bảo mật, biết luật chơi và biết giới hạn&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/zhouxiaoka/autoclip&quot;&gt;zhouxiaoka/autoclip&lt;/a&gt; — Thả một video dài vào, nhận về loạt clip ngắn có phụ đề sẵn sàng đăng&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/cathrynlavery/diagram-design&quot;&gt;cathrynlavery/diagram-design&lt;/a&gt; — Sơ đồ đẹp như designer vẽ, chỉ cần mô tả bằng lời cho AI agent&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stablyai/orca&quot;&gt;stablyai/orca&lt;/a&gt; — Giao việc cho cả đội AI agent, còn bạn chỉ việc duyệt kết quả&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/obra/superpowers&quot;&gt;obra/superpowers&lt;/a&gt; — Dạy coding agent hỏi kỹ, lên kế hoạch và viết test trước khi code&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/google-labs-code/stitch-skills&quot;&gt;google-labs-code/stitch-skills&lt;/a&gt; — Cho coding agent cầm bút thiết kế giao diện rồi tự chuyển thành code&lt;/li&gt;&lt;/ol&gt;</content>
+  </entry>
   <entry>
     <id>https://sontvwork.github.io/weekly-trending/2026-11-29/</id>
     <title>Top 10 GitHub Trending · 23/11 – 29/11/2026</title>

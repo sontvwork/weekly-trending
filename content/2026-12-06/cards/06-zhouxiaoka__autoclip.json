@@ -1,0 +1,16 @@
+{
+  "repo": "zhouxiaoka/autoclip",
+  "tagline": "Thả một video dài vào, nhận về loạt clip ngắn có phụ đề sẵn sàng đăng",
+  "summary": [
+    "✂️ Một ứng dụng giúp bạn biến podcast, phỏng vấn, buổi stream dài thành clip ngắn có phụ đề (TikTok, Shorts, Reels, Douyin) mà không tốn phí thuê bao",
+    "🔒 Cắt và dựng video ngay trên máy bạn; muốn offline hoàn toàn thì ghép với Ollama và Whisper",
+    "🎨 Thả một clip viral bạn thích vào, nó học lại kiểu chữ, màu sắc, chuyển động thành template dùng mãi",
+    "🤖 Có sẵn CLI và MCP server để coding agent (Claude Code, Cursor, Codex) tự cắt video từ terminal"
+  ],
+  "use_cases": [
+    "🎙️ Vừa quay xong tập podcast hay phỏng vấn dài: để nó tìm khoảnh khắc hay, cắt thành clip dọc",
+    "🎮 Streamer vừa tắt OBS sau buổi live: highlight được tự xếp hàng cắt ngay, khỏi ngồi tua lại",
+    "📚 Có khoá học hay bài talk muốn tái sử dụng: chia thành loạt video ngắn kèm phụ đề, ảnh bìa"
+  ],
+  "refs": []
+}

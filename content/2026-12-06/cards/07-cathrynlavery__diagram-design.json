@@ -1,0 +1,16 @@
+{
+  "repo": "cathrynlavery/diagram-design",
+  "tagline": "Sơ đồ đẹp như designer vẽ, chỉ cần mô tả bằng lời cho AI agent",
+  "summary": [
+    "🎨 Một skill giúp AI agent vẽ sơ đồ đẹp từ mô tả bằng lời, đúng màu và font thương hiệu của bạn (Claude Code, Codex, Cursor, GitHub Copilot)",
+    "🖋️ Agent vốn hiểu nội dung nhưng thiếu gu, nên tác giả viết gu thành luật: một màu nhấn, nét mảnh, không đổ bóng",
+    "📄 Kết quả là một file HTML duy nhất, nhấp đúp là mở, xuất tiếp sang SVG hay PNG được",
+    "⚖️ Tác giả nói thẳng: docs trong Git đổi mỗi sprint thì Mermaid vẫn hợp hơn, còn đây là cho sơ đồ đem đi xuất bản"
+  ],
+  "use_cases": [
+    "✍️ Sắp đăng blog hay tài liệu: có sơ đồ hợp phong cách site thay vì mấy hộp bo tròn chung chung",
+    "🔄 Đang giữ sơ đồ Mermaid, draw.io hay Excalidraw cũ: nhờ agent vẽ lại cho chỉn chu trước khi trình bày",
+    "📊 Cần gấp một quadrant ưu tiên dự án hay sequence luồng gọi API: tả một câu, nhận file mở ngay"
+  ],
+  "refs": []
+}

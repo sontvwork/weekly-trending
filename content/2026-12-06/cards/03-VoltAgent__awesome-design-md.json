@@ -1,0 +1,15 @@
+{
+  "repo": "VoltAgent/awesome-design-md",
+  "tagline": "Mượn gu thiết kế của các thương hiệu lớn để AI dựng giao diện đẹp và đồng bộ",
+  "summary": [
+    "📚 Một bộ \"sổ tay phong cách\" giúp AI dựng giao diện giống website thương hiệu lớn mà chỉ cần thả một file vào dự án (coding agent, Google Stitch)",
+    "🎨 Không chỉ tả chung chung kiểu \"tông tối, tối giản\": mỗi file ghi rõ mã màu, cỡ chữ, kiểu nút và cả những điều cấm kỵ",
+    "📄 Chỉ là Markdown thuần, không cần xuất Figma hay cài công cụ gì, kèm trang xem trước để ngắm trước khi chọn",
+    "🕹️ Có 134 phong cách, từ Stripe, Linear đến Ferrari, thậm chí cả loạt web hoài cổ thập niên 1990"
+  ],
+  "use_cases": [
+    "🚀 Làm side project mà không có designer: chọn một phong cách ưng ý, bảo agent dựng trang theo đó",
+    "🧭 Code bằng AI mà mỗi trang ra một kiểu: dùng một DESIGN.md làm luật thiết kế chung cho cả dự án"
+  ],
+  "refs": []
+}

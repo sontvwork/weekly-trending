@@ -1,0 +1,16 @@
+{
+  "repo": "mvanhorn/last30days-skill",
+  "tagline": "Biết người thật đang nói gì về bất kỳ chủ đề nào trong tháng qua",
+  "summary": [
+    "🔎 Một skill giúp AI agent xem thiên hạ đang bàn gì về một chủ đề trong tháng qua, mà không cần cấu hình (Claude Code, Codex, Cursor)",
+    "🗣️ Lục cùng lúc Reddit, X, YouTube, TikTok, Hacker News, Polymarket rồi xếp hạng theo upvote, lượt xem và cả tiền cược thật",
+    "🧭 Google gom bài của biên tập viên, còn công cụ này nghe tiếng nói của người dùng thật",
+    "🕵️ Với chủ đề là một công ty, nó còn soi bằng sáng chế mới và tin tuyển dụng để đoán thứ sắp ra mắt"
+  ],
+  "use_cases": [
+    "🤝 Mai gặp đối tác hay CEO: nắm ngay họ đang làm gì, nói gì trong tháng này",
+    "🛠️ Đang phân vân chọn công cụ: xem cộng đồng thật sự khen chê gì thay vì đọc blog cũ",
+    "📈 Làm nội dung, muốn bắt trend sớm: nhận danh sách chủ đề đang lên nhanh kèm số liệu"
+  ],
+  "refs": []
+}

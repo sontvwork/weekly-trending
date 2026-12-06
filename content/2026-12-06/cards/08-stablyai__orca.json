@@ -1,0 +1,16 @@
+{
+  "repo": "stablyai/orca",
+  "tagline": "Giao việc cho cả đội AI agent, còn bạn chỉ việc duyệt kết quả",
+  "summary": [
+    "🐋 Một IDE cho AI agent giúp bạn điều hành cả đội bot lập trình chạy song song mà vẫn dùng gói thuê bao sẵn có (Claude Code, Codex, Grok, Cursor)",
+    "🧑‍💼 Như một trưởng nhóm: giao việc lớn cho một agent, nó tự chia việc cho các agent khác rồi gom kết quả về",
+    "💻 Agent vẫn chạy khi laptop ngủ, nhờ server từ xa, máy SSH hoặc VM đám mây riêng",
+    "📖 Mã nguồn mở, trí nhớ của bot là file Markdown bình thường mà bạn đọc và sửa được"
+  ],
+  "use_cases": [
+    "💬 Có bug được báo trong Slack, Linear hay GitHub: nhờ bot sửa, quay lại đã có pull request được test",
+    "🌙 Ngán việc lặt vặt định kỳ như nâng dependency hay dọn test chập chờn: hẹn lịch để agent tự làm",
+    "📱 Rời bàn làm việc khi agent còn đang chạy: nhận thông báo và trả lời nó ngay trên điện thoại"
+  ],
+  "refs": []
+}
