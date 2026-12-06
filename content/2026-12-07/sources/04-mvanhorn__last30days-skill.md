@@ -5,10 +5,10 @@
 - URL: https://github.com/mvanhorn/last30days-skill
 - Mô tả trên GitHub: The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 - Ngôn ngữ chính: Python
-- Tổng sao: 81194
+- Tổng sao: 81377
 - Sao tăng trong tuần: 4425
-- Fork: 7543
-- Lấy lúc (UTC): 2026-12-06T09:29:55Z
+- Fork: 7567
+- Lấy lúc (UTC): 2026-12-06T18:53:50Z
 - README: README.md (36526 ký tự, đã cắt còn 30000)
 
 ======== README (nguyên văn) ========

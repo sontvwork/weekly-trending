@@ -5,10 +5,10 @@
 - URL: https://github.com/anthropics/formal-math
 - Mô tả trên GitHub: (không có)
 - Ngôn ngữ chính: Lean
-- Tổng sao: 2066
+- Tổng sao: 2102
 - Sao tăng trong tuần: 864
-- Fork: 267
-- Lấy lúc (UTC): 2026-12-06T09:29:55Z
+- Fork: 270
+- Lấy lúc (UTC): 2026-12-06T18:53:50Z
 - README: README.md (5307 ký tự)
 
 ======== README (nguyên văn) ========
