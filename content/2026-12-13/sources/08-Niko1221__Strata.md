@@ -5,10 +5,10 @@
 - URL: https://github.com/Niko1221/Strata
 - Mô tả trên GitHub: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 - Ngôn ngữ chính: C++
-- Tổng sao: 62201
+- Tổng sao: 62205
 - Sao tăng trong tuần: 9798
-- Fork: 7014
-- Lấy lúc (UTC): 2026-12-13T15:00:14Z
+- Fork: 7015
+- Lấy lúc (UTC): 2026-12-13T15:03:44Z
 - README: README.md (14472 ký tự)
 
 ======== README (nguyên văn) ========

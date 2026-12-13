@@ -5,10 +5,10 @@
 - URL: https://github.com/koala73/worldmonitor
 - Mô tả trên GitHub: Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 - Ngôn ngữ chính: TypeScript
-- Tổng sao: 93888
+- Tổng sao: 93891
 - Sao tăng trong tuần: 1817
-- Fork: 14852
-- Lấy lúc (UTC): 2026-12-13T15:00:14Z
+- Fork: 14853
+- Lấy lúc (UTC): 2026-12-13T15:03:44Z
 - README: README.md (16579 ký tự)
 
 ======== README (nguyên văn) ========

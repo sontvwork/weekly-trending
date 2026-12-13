@@ -5,10 +5,10 @@
 - URL: https://github.com/jesdga95/basalt
 - Mô tả trên GitHub: Local inference engine optimized for NVIDIA Blackwell
 - Ngôn ngữ chính: C++
-- Tổng sao: 6654
+- Tổng sao: 6655
 - Sao tăng trong tuần: 3362
 - Fork: 1126
-- Lấy lúc (UTC): 2026-12-13T15:00:14Z
+- Lấy lúc (UTC): 2026-12-13T15:03:44Z
 - README: README.md (11224 ký tự)
 
 ======== README (nguyên văn) ========

@@ -5,10 +5,10 @@
 - URL: https://github.com/stablyai/orca
 - Mô tả trên GitHub: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 - Ngôn ngữ chính: TypeScript
-- Tổng sao: 179046
+- Tổng sao: 179051
 - Sao tăng trong tuần: 19818
-- Fork: 11552
-- Lấy lúc (UTC): 2026-12-13T15:00:14Z
+- Fork: 11553
+- Lấy lúc (UTC): 2026-12-13T15:03:44Z
 - README: README.md (21758 ký tự)
 
 ======== README (nguyên văn) ========

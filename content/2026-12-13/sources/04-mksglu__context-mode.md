@@ -5,10 +5,10 @@
 - URL: https://github.com/mksglu/context-mode
 - Mô tả trên GitHub: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
 - Ngôn ngữ chính: JavaScript
-- Tổng sao: 38575
+- Tổng sao: 38576
 - Sao tăng trong tuần: 2655
 - Fork: 2753
-- Lấy lúc (UTC): 2026-12-13T15:00:14Z
+- Lấy lúc (UTC): 2026-12-13T15:03:44Z
 - README: README.md (49929 ký tự, đã cắt còn 30000)
 
 ======== README (nguyên văn) ========
