@@ -1,0 +1,16 @@
+{
+  "repo": "BitterSecurity/Decepticon",
+  "tagline": "Đội AI tự đóng vai kẻ tấn công để tìm lỗ hổng trước khi hacker thật tới",
+  "summary": [
+    "🛡️ Một agent red team tự động giúp đội bảo mật mô phỏng cuộc tấn công thật (Claude Code, Codex) mà không cần người gõ từng lệnh",
+    "⛓️ Không chỉ chạy nmap rồi in báo cáo: nó đi theo chuỗi tấn công từ thăm dò, khai thác, leo quyền tới di chuyển ngang",
+    "🧪 16 agent chuyên biệt theo từng giai đoạn, mỗi mục tiêu một ngữ cảnh mới nên không bị nhiễu",
+    "📦 Mọi lệnh chạy trong sandbox Kali Linux cách ly, README nêu kết quả 102/104 bài trong bộ benchmark XBOW"
+  ],
+  "use_cases": [
+    "🎯 Được cấp phép kiểm thử một hệ thống: giao mục tiêu và luật chơi, để agent dò đường và thử khai thác",
+    "🔌 Đang dùng Claude Code hoặc Codex: gắn Decepticon qua MCP để trợ lý của bạn điều khiển cả cuộc diễn tập",
+    "🔬 Đang nghiên cứu hoặc xây công cụ bảo mật bằng AI: cài SDK `decepticon` bằng pip để dựng agent riêng"
+  ],
+  "refs": []
+}

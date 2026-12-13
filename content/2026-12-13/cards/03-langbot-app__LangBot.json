@@ -1,0 +1,16 @@
+{
+  "repo": "langbot-app/LangBot",
+  "tagline": "Đưa AI vào thẳng nhóm chat đang dùng, khỏi bắt ai cài thêm app",
+  "summary": [
+    "🤖 Một nền tảng mã nguồn mở giúp bạn đặt bot AI vào các app chat (Discord, Telegram, Slack, WeChat) mà không cần ai đổi công cụ.",
+    "🔗 Cắm được model có sẵn (OpenAI, Claude, Gemini, Ollama) hoặc app đã dựng ở Dify, n8n, Coze, Langflow, tất cả quản lý từ một bảng điều khiển.",
+    "🏠 Tự host bằng một dòng lệnh hoặc dùng bản online, giấy phép Apache 2.0 cho dùng thương mại",
+    "🧩 Mở rộng bằng plugin, MCP server và Skills từ chợ extension, hoặc tự viết plugin"
+  ],
+  "use_cases": [
+    "👥 Đang quản lý nhóm cộng đồng: bot trả lời người mới hỏi bắt đầu từ đâu, dựa trên tài liệu của bạn",
+    "🛎️ Khách hỏi đi hỏi lại về giá và FAQ: nạp tài liệu vào knowledge base cho bot trả lời trên WeCom",
+    "⏰ Có việc lặp lại như nhắc lịch, nhận đăng ký sự kiện: dựng workflow chạy ngay trong chat"
+  ],
+  "refs": []
+}

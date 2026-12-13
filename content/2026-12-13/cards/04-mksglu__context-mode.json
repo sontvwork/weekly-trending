@@ -1,0 +1,16 @@
+{
+  "repo": "mksglu/context-mode",
+  "tagline": "Để agent đọc log và trang web khổng lồ mà context vẫn gọn",
+  "summary": [
+    "🧰 Một plugin giúp coding agent (Claude Code, Codex, Gemini CLI) xử lý output khổng lồ mà không làm đầy cửa sổ context, miễn phí và chạy local",
+    "📦 Output đầy đủ nằm lại trong cơ sở dữ liệu trên máy bạn, agent chỉ nhận đúng phần nó hỏi",
+    "✍️ Thay vì đọc cả đống dữ liệu, agent viết một đoạn script ngắn và chỉ phần script in ra mới vào context",
+    "🔒 Không telemetry, dữ liệu sử dụng ở lại máy bạn, cài xong dùng offline được"
+  ],
+  "use_cases": [
+    "🐞 Debug cả buổi chiều với test chạy chậm: log dài không đẩy agent tới lúc phải nén context",
+    "🌐 Bắt agent tra tài liệu hay trang web dài: nó tìm đúng đoạn cần thay vì nuốt cả trang",
+    "🔄 Phiên làm việc dài bị compaction: agent đọc lại trạng thái cũ và tìm lại output trước đó theo từ khoá"
+  ],
+  "refs": []
+}

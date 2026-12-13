@@ -1,0 +1,3 @@
+🚀 orca: chạy nhiều coding agent song song, mỗi agent một worktree riêng, có bản desktop lẫn mobile
+🛡️ Decepticon: đội agent red team tự mô phỏng tấn công thật trong sandbox Kali, từ thăm dò tới leo quyền
+🧠 context-mode: plugin giữ output khổng lồ ngoài context của coding agent, chạy local, không telemetry

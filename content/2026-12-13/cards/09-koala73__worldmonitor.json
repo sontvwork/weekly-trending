@@ -1,0 +1,16 @@
+{
+  "repo": "koala73/worldmonitor",
+  "tagline": "Một màn hình duy nhất để nhìn toàn cảnh thế giới đang diễn ra theo thời gian thực",
+  "summary": [
+    "🌍 Một bảng điều khiển mã nguồn mở giúp bạn theo dõi tin tức, xung đột, thị trường và rủi ro quốc gia cùng lúc",
+    "🤖 Tin từ nhiều nguồn được AI tổng hợp thành bản tóm tắt, và có thể chạy với Ollama mà không cần API key.",
+    "🔌 Dùng được nhiều kiểu: web, app desktop, dashboard trong terminal, CLI, REST API, SDK và MCP server cho AI agent.",
+    "🏠 Tự dựng trên máy mình bằng một lệnh cài Docker."
+  ],
+  "use_cases": [
+    "📰 Mỗi sáng muốn nắm nhanh thế giới có gì nóng: mở một nơi thay vì lướt hàng chục trang tin",
+    "📈 Làm tài chính hay hàng hoá: đối chiếu xung đột, tuyến vận tải với biến động thị trường",
+    "🧠 Xây AI agent cần dữ liệu địa chính trị: gọi thẳng qua MCP server hoặc API"
+  ],
+  "refs": []
+}

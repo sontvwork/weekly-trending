@@ -1,0 +1,15 @@
+{
+  "repo": "Niko1221/Strata",
+  "tagline": "Chạy model AI cỡ lớn ngay trên card đồ họa hay máy Mac của bạn",
+  "summary": [
+    "🖥️ Một ứng dụng giúp bạn chat và viết code với model AI lớn ngay trên máy cá nhân mà không cần tài khoản hay dịch vụ đám mây",
+    "📦 Mỗi model có sẵn các gói nén theo dung lượng bộ nhớ card đồ họa, nên máy yếu hơn vẫn có gói để thử",
+    "🧩 Hỗ trợ card Nvidia, AMD, Intel Arc và chip Apple Silicon, cài bằng một bộ cài hoặc dòng lệnh `strata launch`",
+    "🔌 Cắm được vào Claude Code, Codex CLI, OpenCode qua API tương thích OpenAI và Anthropic"
+  ],
+  "use_cases": [
+    "🔐 Code với AI mà ngại gửi mã nguồn ra ngoài: chạy model local, nối vào Claude Code",
+    "🛒 Card tầm trung hoặc Mac 16 GiB: chọn gói vừa bộ nhớ rồi chạy thử"
+  ],
+  "refs": []
+}

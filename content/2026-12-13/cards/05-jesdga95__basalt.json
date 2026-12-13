@@ -1,0 +1,16 @@
+{
+  "repo": "jesdga95/basalt",
+  "tagline": "Chạy LLM cỡ lớn ngay trên card NVIDIA Blackwell của bạn, không cần cloud",
+  "summary": [
+    "🖥️ Một engine giúp bạn chạy các mô hình ngôn ngữ lớn (Qwen, DeepSeek, Gemma) ngay trên máy mình mà tận dụng card NVIDIA Blackwell",
+    "🧠 Phần mô hình không vừa VRAM (các expert của mô hình MoE) được đẩy sang RAM hệ thống, và có thể chia thêm cho nhiều GPU",
+    "🔌 Server nói được cả API của OpenAI lẫn Anthropic, nên app có sẵn chỉ cần đổi địa chỉ",
+    "🩺 Có lệnh `basalt doctor` chỉ ra từng thứ còn thiếu (driver, GPU, cuBLAS) kèm cách sửa"
+  ],
+  "use_cases": [
+    "🏠 Có máy với card Blackwell hoặc DGX Spark: tự host model, gọi bằng code OpenAI hay Anthropic quen thuộc",
+    "🖼️ Cần model đọc PDF, ảnh hoặc video ngay trên máy: một số model trong danh sách hỗ trợ sẵn",
+    "📚 Muốn thử model ngữ cảnh dài mà VRAM hạn chế: để RAM gánh phần expert"
+  ],
+  "refs": []
+}

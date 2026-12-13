@@ -1,0 +1,16 @@
+{
+  "repo": "thesysdev/openui",
+  "tagline": "Cho AI trả lời bằng giao diện thật thay vì một khối chữ",
+  "summary": [
+    "🧩 Một framework giúp AI chat dựng ra biểu đồ, form, bảng bấm được ngay khi đang trả lời (React, Vue, SwiftUI) mà không cần bạn viết tay từng màn hình",
+    "🎛️ Bạn tự khai báo bộ component cho phép dùng, model chỉ được sinh ra đúng những thứ đó",
+    "⚡ OpenUI Lang là ngôn ngữ gọn, dựng được từng phần khi token còn đang chảy về, dùng tới 67% ít token hơn JSON",
+    "💬 Cùng một kết quả còn hiện được thành tin nhắn tương tác trong Slack, Teams, Discord, Telegram, WhatsApp"
+  ],
+  "use_cases": [
+    "📊 Đang làm chatbot phân tích dữ liệu: để AI trả về biểu đồ và bảng thay vì đoạn markdown dài",
+    "📝 Cần AI thu thập thông tin từ người dùng: sinh form ngay trong khung chat để họ điền và bấm",
+    "🤖 Muốn bot Slack hoặc Teams trả lời bằng thẻ có nút bấm: một nguồn, hiển thị native trên từng nền tảng"
+  ],
+  "refs": []
+}

@@ -1,0 +1,16 @@
+{
+  "repo": "magnitudedev/magnitude",
+  "tagline": "Chạy model mã nguồn mở cỡ lớn ngay trên máy Mac hay PC bạn đang có",
+  "summary": [
+    "🚀 Một inference engine giúp bạn chạy model AI lớn trên Mac hay PC thường mà không cần card đồ họa khủng (Apple Silicon, NVIDIA, AMD)",
+    "🧠 Chia model ra GPU, RAM và SSD rồi đoán trước phần sắp cần để nạp sẵn, nên model lớn hơn bộ nhớ vẫn chạy được",
+    "⚙️ Tự tối ưu cho đúng con chip của bạn khi tải model, không phải chỉnh cờ hay cấu hình thủ công",
+    "🔒 Miễn phí, giấy phép Apache 2.0, prompt và file không rời khỏi máy, không tốn tiền token"
+  ],
+  "use_cases": [
+    "💻 Muốn chạy model mở lớn nhưng chỉ có laptop hay desktop bình thường: cài một lần, nó tự chọn model hợp máy",
+    "🤖 Đang dùng coding agent (Claude Code, Codex, Cline) và ngán tiền token: một cú click trỏ agent về model local",
+    "🔐 Làm việc với code hay tài liệu nhạy cảm không được gửi ra ngoài: chạy offline sau khi tải model"
+  ],
+  "refs": []
+}

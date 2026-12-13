@@ -1,0 +1,16 @@
+{
+  "repo": "stablyai/orca",
+  "tagline": "Giao việc cho cả đội agent code rồi chỉ việc duyệt kết quả",
+  "summary": [
+    "🐋 Một ứng dụng giúp bạn chạy nhiều coding agent (Claude Code, Codex, Cursor) cùng lúc, bằng chính gói đăng ký của bạn",
+    "🌳 Mỗi agent làm trong một worktree riêng nên không giẫm chân nhau, và một agent chính có thể chia việc cho các agent con",
+    "📱 Có bản desktop, mobile và chạy từ xa, nên agent vẫn làm tiếp khi laptop ngủ",
+    "🔓 Mã nguồn mở, agent nào chạy được trong terminal thì chạy được trong Orca"
+  ],
+  "use_cases": [
+    "🐛 Có bug trong Slack, Linear hoặc GitHub: nhờ một bot sửa rồi quay lại nhận pull request đã test",
+    "🚶 Đang rời bàn làm việc mà agent cần hỏi: điện thoại báo, bạn trả lời ngay để việc tiếp tục",
+    "🧪 Việc lặp lại như nâng dependency hằng đêm hay dọn flaky test: đặt lịch cho agent tự chạy"
+  ],
+  "refs": []
+}

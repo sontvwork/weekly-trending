@@ -1,0 +1,16 @@
+{
+  "repo": "RinDig/icm-architect",
+  "tagline": "Biến quy trình làm việc của bạn thành một thư mục mà agent đọc là biết làm gì",
+  "summary": [
+    "🗂️ Một agent skill giúp bạn dựng quy trình thành cây thư mục và file markdown để một agent làm trọn việc (Claude Code, Codex, Gemini CLI, Cursor)",
+    "🧭 Thư mục đánh số thay cho code điều phối: thứ tự, phạm vi ngữ cảnh và trạng thái đều nằm trong file thường, người mở ra là thấy ngay",
+    "✅ Mỗi bước kết thúc bằng một lần kiểm tra, nên đi sai được bắt trước khi bước sau khuếch đại lỗi",
+    "🔓 Workspace chỉ là thư mục và markdown, không phụ thuộc vào một hãng nào"
+  ],
+  "use_cases": [
+    "🏗️ Có quy trình lặp đi lặp lại trong đầu: mô tả cho agent, nhận về workspace gọn gàng sẵn dùng",
+    "🧹 Folder, repo hay vault ghi chú lộn xộn: để agent rà soát, đề xuất sơ đồ chuyển đổi rồi mới di chuyển",
+    "📚 Có đống transcript và tài liệu nghiên cứu: gom thành bộ kiến thức có trích dẫn đối chiếu được nguồn"
+  ],
+  "refs": []
+}

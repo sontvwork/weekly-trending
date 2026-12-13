@@ -5,8 +5,17 @@
   <subtitle>Bản tin tiếng Việt về các repo nổi bật nhất trên GitHub mỗi tuần: để làm gì, use case.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://sontvwork.github.io/weekly-trending/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://sontvwork.github.io/weekly-trending/"/>
-  <updated>2026-12-06T12:00:00Z</updated>
+  <updated>2026-12-13T12:00:00Z</updated>
   <author><name>Weekly Trending</name></author>
+  <entry>
+    <id>https://sontvwork.github.io/weekly-trending/2026-12-13/</id>
+    <title>Top 10 GitHub Trending · 07/12 – 13/12/2026</title>
+    <link rel="alternate" type="text/html" href="https://sontvwork.github.io/weekly-trending/2026-12-13/"/>
+    <published>2026-12-13T12:00:00Z</published>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <summary type="text">🚀 orca: chạy nhiều coding agent song song, mỗi agent một worktree riêng, có bản desktop lẫn mobile · 🛡️ Decepticon: đội agent red team tự mô phỏng tấn công thật trong sandbox Kali, từ thăm dò tới leo quyền · 🧠 context-mode: plugin giữ output khổng lồ ngoài context của coding agent, chạy local, không telemetry</summary>
+    <content type="html">&lt;p&gt;🚀 orca: chạy nhiều coding agent song song, mỗi agent một worktree riêng, có bản desktop lẫn mobile&lt;br&gt;🛡️ Decepticon: đội agent red team tự mô phỏng tấn công thật trong sandbox Kali, từ thăm dò tới leo quyền&lt;br&gt;🧠 context-mode: plugin giữ output khổng lồ ngoài context của coding agent, chạy local, không telemetry&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/magnitudedev/magnitude&quot;&gt;magnitudedev/magnitude&lt;/a&gt; — Chạy model mã nguồn mở cỡ lớn ngay trên máy Mac hay PC bạn đang có&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/RinDig/icm-architect&quot;&gt;RinDig/icm-architect&lt;/a&gt; — Biến quy trình làm việc của bạn thành một thư mục mà agent đọc là biết làm gì&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/langbot-app/LangBot&quot;&gt;langbot-app/LangBot&lt;/a&gt; — Đưa AI vào thẳng nhóm chat đang dùng, khỏi bắt ai cài thêm app&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/mksglu/context-mode&quot;&gt;mksglu/context-mode&lt;/a&gt; — Để agent đọc log và trang web khổng lồ mà context vẫn gọn&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/jesdga95/basalt&quot;&gt;jesdga95/basalt&lt;/a&gt; — Chạy LLM cỡ lớn ngay trên card NVIDIA Blackwell của bạn, không cần cloud&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/BitterSecurity/Decepticon&quot;&gt;BitterSecurity/Decepticon&lt;/a&gt; — Đội AI tự đóng vai kẻ tấn công để tìm lỗ hổng trước khi hacker thật tới&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/thesysdev/openui&quot;&gt;thesysdev/openui&lt;/a&gt; — Cho AI trả lời bằng giao diện thật thay vì một khối chữ&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Niko1221/Strata&quot;&gt;Niko1221/Strata&lt;/a&gt; — Chạy model AI cỡ lớn ngay trên card đồ họa hay máy Mac của bạn&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/koala73/worldmonitor&quot;&gt;koala73/worldmonitor&lt;/a&gt; — Một màn hình duy nhất để nhìn toàn cảnh thế giới đang diễn ra theo thời gian thực&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stablyai/orca&quot;&gt;stablyai/orca&lt;/a&gt; — Giao việc cho cả đội agent code rồi chỉ việc duyệt kết quả&lt;/li&gt;&lt;/ol&gt;</content>
+  </entry>
   <entry>
     <id>https://sontvwork.github.io/weekly-trending/2026-12-06/</id>
     <title>Top 10 GitHub Trending · 30/11 – 06/12/2026</title>
