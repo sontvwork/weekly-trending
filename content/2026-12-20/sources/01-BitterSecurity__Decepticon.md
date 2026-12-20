@@ -5,10 +5,10 @@
 - URL: https://github.com/BitterSecurity/Decepticon
 - Mô tả trên GitHub: Autonomous Hacking Agent for Red Team
 - Ngôn ngữ chính: Python
-- Tổng sao: 20685
+- Tổng sao: 20843
 - Sao tăng trong tuần: 9188
-- Fork: 3466
-- Lấy lúc (UTC): 2026-12-20T07:07:47Z
+- Fork: 3498
+- Lấy lúc (UTC): 2026-12-20T13:49:22Z
 - README: README.md (21463 ký tự)
 
 ======== README (nguyên văn) ========
