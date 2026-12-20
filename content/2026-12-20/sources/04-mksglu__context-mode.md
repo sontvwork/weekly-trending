@@ -5,11 +5,11 @@
 - URL: https://github.com/mksglu/context-mode
 - Mô tả trên GitHub: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
 - Ngôn ngữ chính: JavaScript
-- Tổng sao: 38576
-- Sao tăng trong tuần: 2655
-- Fork: 2753
-- Lấy lúc (UTC): 2026-12-13T15:03:44Z
-- README: README.md (49929 ký tự, đã cắt còn 30000)
+- Tổng sao: 42975
+- Sao tăng trong tuần: 5515
+- Fork: 2833
+- Lấy lúc (UTC): 2026-12-20T07:07:47Z
+- README: README.md (50826 ký tự, đã cắt còn 30000)
 
 ======== README (nguyên văn) ========
 
@@ -17,9 +17,11 @@
 
 **A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.**
 
+Agents installing this repo: read [install.md](install.md).
+
 [![npm downloads](https://img.shields.io/npm/dt/context-mode?label=npm%20downloads)](https://www.npmjs.com/package/context-mode) [![GitHub stars](https://img.shields.io/github/stars/mksglu/context-mode?style=flat&color=yellow)](https://github.com/mksglu/context-mode) [![Discord](https://img.shields.io/discord/1478479412700909750?label=Discord&logo=discord&color=5865f2)](https://discord.gg/DCN9jUgN5v) [![License: ELv2](https://img.shields.io/badge/License-ELv2-blue.svg)](LICENSE)
 
-**38K GitHub stars · 1.1M npm downloads** (read 2026-12-13, [stats.json](stats.json)) · on the Hacker News front page and GitHub Trending: [charts and sources](#adoption-stars-and-npm-downloads)
+**43K GitHub stars · 1.3M npm downloads** (read 2026-12-20, [stats.json](stats.json)) · on the Hacker News front page and GitHub Trending: [charts and sources](#adoption-stars-and-npm-downloads)
 
 > The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. [See how the Gateway works](https://contextmode.ai/docs/how-saving-works?utm_source=github&utm_medium=readme&utm_content=quote)
 
@@ -66,7 +68,7 @@ Starred by engineers at these companies: each name is the company field of 2 or 
 
 Pick your agent: [Claude Code](#install-claude-code) · [Codex](#install-codex) · [Gemini CLI](#install-gemini) · [Qwen Code](#install-qwen) · [Pi](#install-pi) · [OMP](#install-omp) · [OpenCode](#install-opencode) · [Copilot CLI](#install-copilot-cli) · [Kiro](#install-kiro) · [VS Code](#install-vscode) · [ZCode](#install-zcode)
 
-Open its block and copy its own install command. Each block also holds the update, check and remove steps, and the [Install guide](https://contextmode.ai/docs/engine/install?utm_source=github&utm_medium=readme&utm_content=install) walks through them.
+Open its block and copy its own install command. Each block also holds the update, check and remove steps, and the [Install guide](docs/install/README.md) walks through them. To remove the plugin, follow [Uninstall](docs/install/README.md#uninstall). Keep `~/.context-mode` when you uninstall: the plugin and the Private AI Gateway CLI both store files there.
 
 The plugin needs Node 24.15.0 or later, from the engines field in [package.json](package.json). On Windows, add Git for Windows: the shell tools run in Git Bash, and doctor checks for it. contextmode installs as the npm package and command `context-mode`. Claude Code, Codex, Gemini CLI and Qwen Code install from GitHub, and each of their commands names the release branch.
 
@@ -314,8 +316,7 @@ Your first task with the plugin, step by step: [First session](https://contextmo
 
 ## Try it
 
-Paste one of these prompts into your agent after the install. Each one ran once, live, in Claude Code 2.1.312, and its answer matched the source data ([evidence and rerun steps](bench/evidence/try-it-2026-11-02/README.md)). The headline numbers in [Benchmarks](#benchmarks) use the median of 5 runs. Other agents do the same job with the same tools: `ctx_execute`, `ctx_index` and `ctx_search`.
-After a prompt, run the stats skill and read the report yourself ([See the saving](#see-the-saving)).
+Paste one of these prompts into your agent after the install. Each one ran once, live, in Claude Code 2.1.312, and its answer matched the source data ([evidence and rerun steps](bench/evidence/try-it-2026-11-02/README.md)). The headline numbers in [Benchmarks](#benchmarks) use the median of 5 runs. Other agents do the same job with the same tools: `ctx_execute`, `ctx_index` and `ctx_search`. After a prompt, run the stats skill and read the report yourself ([See the saving](#see-the-saving)).
 ```text
 On https://react.dev/reference/react/useEffect, show me the example that connects to a chat server and cleans up, and list the rules for the dependency array.
 ```
@@ -507,8 +508,6 @@ One tool call, in time order, from the install to a hook error.
         js.org/@esbuild%2fwin32-x64 282ms (cache miss)
         npm http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-s390x 79ms (cache miss)
         npm http fetch GET 200 https://registry.npmjs.org/@esbuild%2fopenbsd-x64 101ms (cache miss)
-        npm http fetch GET 200 https://registry.npmjs.org/@esbuild%2fwin32-arm64 99ms (cache miss)
-        npm http fetch GET 200 https://registry.npmjs.org/@esbuild%2fdarwin-arm64 99ms (cache miss)
-        … +
+        npm http fetch GET 200 https://r
 
 [… README dài hơn, phần sau đã bị cắt …]
