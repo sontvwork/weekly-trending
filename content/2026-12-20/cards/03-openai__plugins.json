@@ -1,0 +1,15 @@
+{
+  "repo": "openai/plugins",
+  "tagline": "Bộ đồ nghề gắn thêm giúp Codex làm việc thẳng với các công cụ bạn đang dùng",
+  "summary": [
+    "🧩 Một bộ plugin mẫu giúp Codex làm việc thẳng với công cụ quen thuộc (Figma, Notion, Expo, Netlify) mà không phải tự lắp từ đầu",
+    "📦 Mỗi plugin là một gói gọn gàng: có thể kèm skill, MCP, agent, lệnh và hook trong cùng một thư mục",
+    "🛒 Có sẵn marketplace mặc định trỏ vào kho plugin, kể cả bản riêng cho người đăng nhập bằng API key"
+  ],
+  "use_cases": [
+    "📱 Đang dùng Codex làm app iOS, macOS hay React Native: cài plugin sẵn để build, debug và nâng cấp SDK",
+    "🎨 Vừa code vừa cần tới Figma hay Notion: chuyển thiết kế sang code, ghi kế hoạch mà không rời Codex",
+    "🛠️ Định viết plugin Codex của riêng mình: xem các ví dụ đầy đủ để học cấu trúc chuẩn"
+  ],
+  "refs": []
+}

@@ -1,0 +1,16 @@
+{
+  "repo": "NousResearch/hermes-agent",
+  "tagline": "Trợ lý AI tự rút kinh nghiệm, càng làm việc lâu với bạn càng giỏi",
+  "summary": [
+    "🧠 Một AI agent giúp bạn giao việc qua terminal hoặc app chat (Telegram, Discord, Slack, WhatsApp) mà nó tự ghi nhớ và tự học thêm kỹ năng",
+    "📝 Như nhân viên biết ghi sổ tay: làm xong việc khó thì tự viết lại cách làm, lần sau làm tốt hơn và nhớ bạn là ai",
+    "🌍 Không dính vào laptop: chạy trên VPS giá $5 hoặc serverless gần như không tốn tiền lúc rảnh",
+    "🔀 Dùng model nào cũng được (Nous Portal, OpenRouter, OpenAI, endpoint riêng), đổi bằng `hermes model` mà không sửa code"
+  ],
+  "use_cases": [
+    "⏰ Muốn báo cáo hằng ngày hay kiểm tra hằng tuần tự chạy: dặn bằng lời thường, kết quả gửi về app chat",
+    "📱 Đang ở ngoài mà cần agent làm tiếp việc trên máy cloud: nhắn Telegram là giao việc được",
+    "🔁 Đang dùng Claude Code, Codex CLI hay OpenClaw muốn đổi sang: mang theo cài đặt, trí nhớ và skill cũ"
+  ],
+  "refs": []
+}

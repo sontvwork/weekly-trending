@@ -1,0 +1,16 @@
+{
+  "repo": "shanraisshan/claude-code-best-practice",
+  "tagline": "Sổ tay thực chiến giúp bạn đi từ vibe coding lên làm việc bài bản cùng AI agent",
+  "summary": [
+    "📚 Một cuốn sổ tay giúp người dùng Claude Code biết tính năng nào nên dùng và dùng thế nào mà không phải tự mò từng trang tài liệu",
+    "🧪 Nhiều khái niệm có cả bài best practice lẫn bản cài đặt mẫu nằm sẵn trong repo để chạy thử",
+    "🗺️ Xếp các bộ workflow nổi tiếng (Superpowers, Spec Kit, gstack, BMAD-METHOD) cạnh nhau để so từng bước",
+    "💡 Gom mẹo làm việc của Boris Cherny, người tạo ra Claude Code, cùng các chia sẻ từ đội Anthropic"
+  ],
+  "use_cases": [
+    "🚀 Mới chuyển từ vibe coding sang Claude Code: tra bảng khái niệm để biết subagent, skill, hook dùng lúc nào",
+    "🧭 Đang chọn quy trình làm việc với agent cho team: so các workflow có sẵn trước khi cài thử",
+    "🔀 Muốn nhờ Codex hay Gemini review code Claude viết: tra nhanh plugin, MCP hoặc router phù hợp"
+  ],
+  "refs": []
+}

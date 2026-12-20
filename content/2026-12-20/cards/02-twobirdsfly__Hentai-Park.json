@@ -1,0 +1,15 @@
+{
+  "repo": "twobirdsfly/Hentai-Park",
+  "tagline": "Gom nội dung người lớn rải rác nhiều trang về một app, kèm lớp khoá riêng tư",
+  "summary": [
+    "🔞 Một ứng dụng dành cho người trưởng thành giúp bạn tìm, đọc, xem và lưu nội dung từ nhiều trang mà không phải mở từng trang một",
+    "🔗 App không lưu trữ nội dung, chỉ kết nối tới các trang bên thứ ba rồi bày chung một giao diện",
+    "📱 Bản Android trên điện thoại là bản duy nhất tác giả khuyên dùng hằng ngày, các bản Windows, iOS, Web còn đang thử nghiệm",
+    "🔒 Đặt riêng tư lên trước: khoá ứng dụng, duyệt ẩn danh, làm mờ ảnh bìa, sao lưu có mã hoá"
+  ],
+  "use_cases": [
+    "📚 Đang theo dõi truyện, tiểu thuyết trên nhiều trang: gom về một chỗ, nhớ tiến độ, báo chương mới",
+    "🛡️ Dùng chung điện thoại hoặc hay chia sẻ màn hình: khoá app, làm mờ bìa để giữ kín"
+  ],
+  "refs": []
+}

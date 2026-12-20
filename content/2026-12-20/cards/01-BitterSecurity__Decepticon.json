@@ -1,0 +1,16 @@
+{
+  "repo": "BitterSecurity/Decepticon",
+  "tagline": "Để một đội hacker AI tấn công thử hệ thống của bạn trước kẻ xấu",
+  "summary": [
+    "🎭 Một AI agent giúp đội bảo mật đóng vai hacker thật, tự tìm đường đột nhập mà chỉ đánh vào mục tiêu đã được duyệt (Claude Code, Codex)",
+    "🔗 Không chỉ quét lỗi rồi in báo cáo: nó nối các bước dò thám, khai thác, leo quyền, lan sang máy khác như kẻ tấn công thật",
+    "📦 Mọi lệnh chạy trong sandbox Kali Linux trên một mạng riêng, tách khỏi phần điều khiển",
+    "🧪 Vượt qua 102 trên 104 bài của bộ benchmark XBOW validation"
+  ],
+  "use_cases": [
+    "🧨 Nhận hợp đồng pentest có ủy quyền: để agent chạy chuỗi tấn công, bạn tập trung duyệt kết quả",
+    "🏢 Muốn biết kẻ xấu đi được bao xa trong mạng công ty: diễn tập red team trước khi chuyện thật xảy ra",
+    "🤖 Đang quen làm việc với Claude Code hoặc Codex: cắm Decepticon qua MCP để giao việc pentest ngay tại đó"
+  ],
+  "refs": []
+}

@@ -1,0 +1,17 @@
+{
+  "repo": "Ray-lea/Argus",
+  "tagline": "Biết ngay thủ phạm làm máy Windows chậm, kể cả chuyện xảy ra từ hôm qua",
+  "summary": [
+    "💻 Một trình quản lý tác vụ thay cho Task Manager giúp bạn xem ứng dụng nào đang ngốn máy Windows mà mở và sắp xếp nhanh hơn hẳn",
+    "⚡ Lúc máy bận, Task Manager gốc phải chờ 2.5 giây mới sắp xếp xong, Argus vẫn dưới 100 ms",
+    "⏪ Lưu lịch sử tài nguyên mặc định 30 ngày: bấm vào một thời điểm trên biểu đồ là thấy tiến trình nào bận nhất lúc đó",
+    "🔍 Gom vào một chỗ những thứ bản gốc không có: nhiệt độ CPU, sức khoẻ ổ cứng, ai đang giữ file, ai chiếm cổng mạng",
+    "🔒 Không có telemetry hay tự gửi báo lỗi; AI trên máy có thể hỏi qua MCP ở chế độ chỉ đọc, mặc định tắt"
+  ],
+  "use_cases": [
+    "🐢 Chiều qua máy bỗng giật lag không rõ lý do: tua lại lịch sử xem lúc đó ai ngốn tài nguyên",
+    "📁 Không xoá được file vì đang bị mở: kéo file vào cửa sổ để biết ứng dụng nào giữ nó",
+    "🔌 Chạy dev server thì cổng 8080 đã bị chiếm: tìm ra tiến trình đang chiếm cổng rồi ngắt luôn kết nối"
+  ],
+  "refs": []
+}

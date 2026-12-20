@@ -1,0 +1,3 @@
+🎭 Decepticon: AI agent pentest có ủy quyền, tự nối dò thám, khai thác, leo quyền trong sandbox Kali, vượt 102/104 bài XBOW
+💻 Argus: thay Task Manager trên Windows, sắp xếp dưới 100 ms, lưu lịch sử tài nguyên 30 ngày, xem nhiệt độ CPU
+🧹 context-mode: plugin cho Claude Code, Codex, cất output vào kho local, agent chỉ nhận đoạn cần, context nhẹ hơn 99%

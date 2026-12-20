@@ -1,0 +1,16 @@
+{
+  "repo": "magnitudedev/magnitude",
+  "tagline": "Chạy model AI mở cỡ lớn ngay trên chiếc máy bạn đang có",
+  "summary": [
+    "🧠 Một công cụ giúp bạn chạy model AI mở cỡ lớn trên Mac, PC thường rồi nối vào agent (Pi, OpenCode, Codex, Claude Code) mà không tốn tiền token",
+    "📦 Model to hơn bộ nhớ? Nó chia model ra GPU, RAM và SSD, đoán trước phần nào sắp cần để kéo lên kịp lúc",
+    "🎯 Tự dò máy, tự tinh chỉnh cho đúng con chip của bạn, không phải mò cờ hay cấu hình tay",
+    "🔒 Miễn phí, mã nguồn mở Apache 2.0, prompt và file không rời khỏi máy"
+  ],
+  "use_cases": [
+    "💸 Chạy coding agent cả ngày mà ngán hoá đơn API: chuyển sang model mở chạy ngay trên máy",
+    "🔐 Code hay tài liệu nhạy cảm không được gửi lên cloud: vẫn dùng AI agent mà dữ liệu nằm yên tại chỗ",
+    "💻 Máy có GPU ít VRAM: vẫn chạy được model lớn hơn bộ nhớ nhờ tràn sang RAM và SSD"
+  ],
+  "refs": []
+}

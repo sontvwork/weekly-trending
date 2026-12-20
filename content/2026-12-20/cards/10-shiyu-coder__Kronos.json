@@ -1,0 +1,16 @@
+{
+  "repo": "shiyu-coder/Kronos",
+  "tagline": "Đọc biểu đồ nến như một ngôn ngữ để đoán nhịp giá kế tiếp",
+  "summary": [
+    "📈 Một mô hình AI nền tảng giúp bạn dự báo các cây nến giá tiếp theo của cổ phiếu, crypto mà không phải tự huấn luyện từ đầu",
+    "🌍 Được huấn luyện riêng trên dữ liệu nến từ hơn 45 sàn giao dịch toàn cầu, nên quen với độ nhiễu đặc thù của giá thị trường",
+    "🧩 Biến chuỗi nến thành “từ ngữ” rồi học như LLM học câu chữ, thay vì dùng mô hình chuỗi thời gian đa dụng",
+    "🤗 Có sẵn nhiều cỡ mô hình mở trên Hugging Face, vài dòng code là ra dự báo; bài báo được nhận tại AAAI 2026"
+  ],
+  "use_cases": [
+    "🔬 Đang nghiên cứu chiến lược quant: lấy dự báo nến làm tín hiệu thô để đưa vào backtest",
+    "🎯 Có dữ liệu thị trường riêng: fine-tune Kronos cho hợp, có sẵn ví dụ cổ phiếu A-share Trung Quốc kèm backtest",
+    "📊 Cần dự báo cùng lúc nhiều mã: chạy hàng loạt trên GPU thay vì xử lý từng chuỗi một"
+  ],
+  "refs": []
+}

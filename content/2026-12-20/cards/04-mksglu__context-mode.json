@@ -1,0 +1,15 @@
+{
+  "repo": "mksglu/context-mode",
+  "tagline": "Giữ context của coding agent gọn gàng dù nó đọc file, chạy lệnh cả ngày",
+  "summary": [
+    "🧹 Một plugin miễn phí giúp coding agent đọc file, chạy lệnh mà không nhồi cả đống output vào \"trí nhớ\" của nó (Claude Code, Codex, Gemini CLI)",
+    "📦 Giống một thư ký: output đầy đủ được cất vào kho trên máy bạn, agent chỉ nhận đúng đoạn nó hỏi",
+    "📉 Theo benchmark của tác giả, lượng dữ liệu lọt vào context ít hơn khoảng 99% so với output gốc",
+    "🔒 Chạy local, không telemetry, dùng được offline sau khi cài"
+  ],
+  "use_cases": [
+    "🐞 Debug cả buổi chiều: context không đầy giữa chừng, sau khi nén agent vẫn tìm lại output cũ",
+    "📜 Cần agent đọc log dài hay kết quả hàng nghìn test: nó viết script lọc rồi chỉ mang về đáp án"
+  ],
+  "refs": []
+}

@@ -1,0 +1,16 @@
+{
+  "repo": "langbot-app/LangBot",
+  "tagline": "Đưa trợ lý AI vào ngay nhóm chat mà team và khách hàng đang dùng",
+  "summary": [
+    "🤖 Một nền tảng mã nguồn mở giúp bạn thả AI agent vào các app chat quen thuộc (Discord, Telegram, Slack, WeChat) mà không bắt ai cài thêm app mới",
+    "🧠 Dùng luôn AI bạn đã có: chọn thẳng model như Claude, DeepSeek, chạy local qua Ollama, hoặc nối app Dify, n8n sẵn có",
+    "📊 Mọi bot quản lý từ một dashboard web, có log, giám sát, giới hạn tần suất và phân quyền cho cả team",
+    "🏠 Tự host trên server, chạy app desktop hoặc dùng bản cloud không cần viết code hay tự lo API key"
+  ],
+  "use_cases": [
+    "👥 Đang trông cộng đồng Discord, Telegram hay QQ: để bot trả lời người mới dựa trên tài liệu của nhóm",
+    "💬 Khách hỏi đi hỏi lại giá và cách dùng: nạp FAQ vào knowledge base để bot trả lời trên WeChat, WeCom",
+    "⏰ Team ngập việc lặt vặt: nhắc lịch, đăng ký sự kiện, chuyển cảnh báo chạy tự động ngay trong chat"
+  ],
+  "refs": []
+}
