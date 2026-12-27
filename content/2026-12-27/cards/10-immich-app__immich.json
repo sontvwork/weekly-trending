@@ -1,0 +1,15 @@
+{
+  "repo": "immich-app/immich",
+  "tagline": "Kho ảnh và video của cả nhà, nằm trên máy chủ do bạn quản",
+  "summary": [
+    "📸 Một ứng dụng tự host (web và mobile) giúp bạn sao lưu, xem, tìm lại ảnh và video trên máy chủ của mình",
+    "🔍 Tìm ảnh được theo khuôn mặt, vật thể trong hình hay thông tin chụp, không chỉ lướt theo ngày",
+    "👀 Có sẵn bản demo để dùng thử trên web lẫn điện thoại trước khi quyết định cài đặt"
+  ],
+  "use_cases": [
+    "📱 Điện thoại đầy ảnh và muốn tự giữ bản sao: cho app sao lưu về máy chủ riêng",
+    "👪 Gia đình muốn gom ảnh chung một nơi: mỗi người một tài khoản, chia sẻ album với nhau",
+    "🕵 Cần lục lại tấm ảnh cũ có mặt một người: tìm theo khuôn mặt thay vì cuộn mãi"
+  ],
+  "refs": []
+}

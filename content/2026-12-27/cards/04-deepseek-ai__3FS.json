@@ -1,0 +1,14 @@
+{
+  "repo": "deepseek-ai/3FS",
+  "tagline": "Gom hàng loạt ổ SSD thành một kho chung đủ nhanh để nuôi AI",
+  "summary": [
+    "🗄️ Một hệ thống file phân tán giúp đội làm AI cho nhiều máy cùng dùng chung kho dữ liệu nhanh, qua giao diện file quen thuộc",
+    "🧩 Dữ liệu luôn nhất quán giữa các máy, nên code ứng dụng đơn giản và dễ suy luận hơn",
+    "🏭 DeepSeek kể đang chạy thật: một cụm 300 node chuyên chứa KVCache, tức phần LLM đã tính sẵn để dùng lại"
+  ],
+  "use_cases": [
+    "🏋️ Train model trên nhiều máy: lưu checkpoint song song và đọc ngẫu nhiên mẫu dữ liệu, khỏi prefetch hay shuffle trước",
+    "💸 Phục vụ LLM mà RAM không đủ giữ cache: chuyển KVCache sang SSD, rẻ hơn và chứa được nhiều hơn"
+  ],
+  "refs": []
+}

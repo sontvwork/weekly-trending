@@ -1,0 +1,14 @@
+{
+  "repo": "Leonxlnx/cinetic",
+  "tagline": "Giao đề bài cho coding agent, nhận về phim giới thiệu sản phẩm còn sửa được",
+  "summary": [
+    "🎬 Một skill giúp coding agent (Claude Code, Codex) dựng phim đồ hoạ chuyển động từ bản mô tả ý tưởng của bạn",
+    "🧩 Bạn nhận cả phim lẫn mã nguồn, muốn đổi một chữ hay một màu thì sửa rồi xuất lại",
+    "🎵 Agent được hỗ trợ từ viết kịch bản, làm chuyển động, cắt theo nhạc đến kiểm tra bản xuất"
+  ],
+  "use_cases": [
+    "🚀 Sắp ra mắt sản phẩm hay tính năng mà không có đội dựng phim: giao agent làm video giới thiệu",
+    "💡 Cần giải thích một ý khó hiểu: nhờ agent làm video minh hoạ, xem tắt tiếng vẫn hiểu"
+  ],
+  "refs": []
+}

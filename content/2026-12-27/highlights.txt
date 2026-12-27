@@ -1,0 +1,3 @@
+🧍 GNM: dựng đầu người 3D chỉnh bằng tham số, biến ảnh hoặc video thành avatar biểu cảm
+🎬 cinetic: coding agent dựng phim giới thiệu sản phẩm từ mô tả, kèm mã nguồn để sửa
+🕵️ reverse-api-engineer: lướt web một vòng, sinh code gọi API từ request thật, khỏi mò DevTools

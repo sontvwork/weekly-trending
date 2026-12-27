@@ -1,0 +1,16 @@
+{
+  "repo": "NVIDIA/garak",
+  "tagline": "Thử tìm cách làm chatbot của bạn lỡ lời trước khi người ngoài làm được",
+  "summary": [
+    "🕵️ Một công cụ dòng lệnh giúp người làm ứng dụng AI tìm ra điểm yếu của mô hình bằng cách chủ động \"tấn công thử\" nó",
+    "🎯 Hơn 190 bài thử soi nhiều kiểu lỗi: bịa thông tin, lộ dữ liệu, bị cài lệnh qua prompt, jailbreak, nói năng độc hại",
+    "🧩 Soi được từ mô hình trần đến ứng dụng hoàn chỉnh có sẵn rào chắn và công cụ đi kèm",
+    "🆓 Miễn phí, mã nguồn mở theo giấy phép Apache 2.0, chạy trên Linux, macOS và Windows"
+  ],
+  "use_cases": [
+    "🚀 Sắp đưa chatbot cho khách dùng: quét trước xem nó có dễ bị dụ nói bậy hay lộ dữ liệu",
+    "⚖️ Đang phân vân giữa vài mô hình: chạy cùng bộ bài thử, so tỷ lệ thất bại của từng cái",
+    "📋 Cần báo cáo rủi ro theo chuẩn: gom kết quả theo danh mục như OWASP LLM Top 10"
+  ],
+  "refs": []
+}

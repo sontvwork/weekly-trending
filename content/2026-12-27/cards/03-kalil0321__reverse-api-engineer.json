@@ -1,0 +1,14 @@
+{
+  "repo": "kalil0321/reverse-api-engineer",
+  "tagline": "Lướt web một vòng, mang về đoạn code tự lấy dữ liệu cho bạn",
+  "summary": [
+    "🕵️ Một công cụ giúp bạn hay agent (Claude Code, Codex, Cursor, OpenCode) biến website thành code gọi API, khỏi tự mò DevTools",
+    "📡 Nó dựa trên những request trang web thật sự gửi đi khi trình duyệt chạy, do bạn hoặc AI agent điều khiển",
+    "🔒 Có chế độ cách ly: cookie, token được thay thế trước, rồi model chạy trên máy bạn mới viết code"
+  ],
+  "use_cases": [
+    "💼 Cần danh sách việc làm trên trang tuyển dụng nhưng không có sẵn API: lấy về một đoạn code gọi được",
+    "🗂️ Cần gom cùng loại dữ liệu từ nhiều website: đưa danh sách địa chỉ, chạy song song, khống chế chi phí"
+  ],
+  "refs": []
+}

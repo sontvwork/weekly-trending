@@ -1,0 +1,15 @@
+{
+  "repo": "fastrepl/anarlog",
+  "tagline": "Ghi biên bản họp bằng AI mà không cần mời bot lạ vào phòng",
+  "summary": [
+    "📝 Một app sổ tay AI giúp bạn ghi chép và tóm tắt cuộc họp (macOS, Windows, Linux) mà không cần bot tham gia cuộc gọi",
+    "🔒 Ghi chú và bản chép lời nằm ngay trên máy bạn, có thể xuất ra Markdown bất cứ lúc nào",
+    "🔑 Bạn chọn AI xử lý: model chạy tại máy, API key của riêng bạn hoặc cloud trả phí tuỳ chọn",
+    "🔓 Mã nguồn mở, là lựa chọn thay thế Granola; bản Windows và Linux hiện còn beta"
+  ],
+  "use_cases": [
+    "🤫 Họp chuyện nhạy cảm, ngại đẩy dữ liệu lên cloud: ghi âm và xử lý bằng model trên máy",
+    "🔎 Cần nhớ lại điều đã chốt ở buổi họp cũ: cho AI agent tìm và đọc qua MCP"
+  ],
+  "refs": []
+}

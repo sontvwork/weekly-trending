@@ -1,0 +1,15 @@
+{
+  "repo": "Thysrael/Horizon",
+  "tagline": "Để AI đọc lướt cả đống tin, bạn chỉ đọc phần đáng đọc",
+  "summary": [
+    "📡 Một công cụ dùng AI giúp bạn gom tin từ nhiều nơi (Hacker News, Reddit, RSS, GitHub) thành bản tin hằng ngày theo đúng gu",
+    "🎯 Bạn tự đặt tiêu chí chấm điểm cho từng loại tin, chỉ cần sửa file Markdown, không phải đụng vào Python",
+    "🧩 Không chỉ đưa tiêu đề: khi có ích, bản tin kèm thêm bối cảnh và ý kiến bàn luận của cộng đồng",
+    "📬 Đọc ở nơi quen thuộc: trang GitHub Pages, email, WeChat, hoặc đẩy thông báo sang Slack, Discord"
+  ],
+  "use_cases": [
+    "☕ Sáng nào cũng lướt hàng loạt feed vì sợ sót tin: nhận một bản đã lọc và gộp tin trùng",
+    "👥 Nhóm cần cập nhật một mảng chuyên môn: đặt nguồn và tiêu chí riêng, đăng bản tin lên GitHub Pages"
+  ],
+  "refs": []
+}

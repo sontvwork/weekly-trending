@@ -1,0 +1,16 @@
+{
+  "repo": "HKUDS/Vibe-Trading",
+  "tagline": "Hỏi chuyện đầu tư bằng lời thường, nhận lại nghiên cứu có thể kiểm chứng",
+  "summary": [
+    "🤖 Một AI agent giúp bạn biến câu hỏi tài chính thành báo cáo, bài thử chiến lược trên dữ liệu quá khứ và danh mục giả lập",
+    "👥 Có sẵn các nhóm agent nghiên cứu cổ phiếu, định lượng, crypto và rủi ro, như thuê cả phòng phân tích",
+    "🛑 Giao dịch thật chỉ chạy qua sàn môi giới được hỗ trợ, trong giới hạn bạn đặt và có nút dừng khẩn",
+    "🔌 Dùng qua web, CLI hoặc cắm vào Claude Desktop bằng MCP"
+  ],
+  "use_cases": [
+    "🧪 Có ý tưởng mua bán theo quy tắc: backtest và chạy tiền giả trước khi bỏ tiền thật",
+    "📒 Muốn soi lại thói quen giao dịch: đưa nhật ký lệnh vào, so với chiến lược rút ra từ chính nó",
+    "🔎 Đang cân nhắc giữa vài cổ phiếu: so giá, định giá và đọc báo cáo có kiểm tra trích dẫn"
+  ],
+  "refs": ["https://github.com/HKUDS/Vibe-Trading"]
+}

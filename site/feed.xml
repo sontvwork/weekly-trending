@@ -5,8 +5,17 @@
   <subtitle>Bản tin tiếng Việt về các repo nổi bật nhất trên GitHub mỗi tuần: để làm gì, use case.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://sontvwork.github.io/weekly-trending/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://sontvwork.github.io/weekly-trending/"/>
-  <updated>2026-12-20T12:00:00Z</updated>
+  <updated>2026-12-27T12:00:00Z</updated>
   <author><name>Weekly Trending</name></author>
+  <entry>
+    <id>https://sontvwork.github.io/weekly-trending/2026-12-27/</id>
+    <title>Top 10 GitHub Trending · 21/12 – 27/12/2026</title>
+    <link rel="alternate" type="text/html" href="https://sontvwork.github.io/weekly-trending/2026-12-27/"/>
+    <published>2026-12-27T12:00:00Z</published>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <summary type="text">🧍 GNM: dựng đầu người 3D chỉnh bằng tham số, biến ảnh hoặc video thành avatar biểu cảm · 🎬 cinetic: coding agent dựng phim giới thiệu sản phẩm từ mô tả, kèm mã nguồn để sửa · 🕵️ reverse-api-engineer: lướt web một vòng, sinh code gọi API từ request thật, khỏi mò DevTools</summary>
+    <content type="html">&lt;p&gt;🧍 GNM: dựng đầu người 3D chỉnh bằng tham số, biến ảnh hoặc video thành avatar biểu cảm&lt;br&gt;🎬 cinetic: coding agent dựng phim giới thiệu sản phẩm từ mô tả, kèm mã nguồn để sửa&lt;br&gt;🕵️ reverse-api-engineer: lướt web một vòng, sinh code gọi API từ request thật, khỏi mò DevTools&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/google/GNM&quot;&gt;google/GNM&lt;/a&gt; — Dựng đầu và cơ thể người 3D, chỉnh được bằng tham số&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Leonxlnx/cinetic&quot;&gt;Leonxlnx/cinetic&lt;/a&gt; — Giao đề bài cho coding agent, nhận về phim giới thiệu sản phẩm còn sửa được&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/kalil0321/reverse-api-engineer&quot;&gt;kalil0321/reverse-api-engineer&lt;/a&gt; — Lướt web một vòng, mang về đoạn code tự lấy dữ liệu cho bạn&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/deepseek-ai/3FS&quot;&gt;deepseek-ai/3FS&lt;/a&gt; — Gom hàng loạt ổ SSD thành một kho chung đủ nhanh để nuôi AI&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/fastrepl/anarlog&quot;&gt;fastrepl/anarlog&lt;/a&gt; — Ghi biên bản họp bằng AI mà không cần mời bot lạ vào phòng&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/NVIDIA/garak&quot;&gt;NVIDIA/garak&lt;/a&gt; — Thử tìm cách làm chatbot của bạn lỡ lời trước khi người ngoài làm được&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/HKUDS/Vibe-Trading&quot;&gt;HKUDS/Vibe-Trading&lt;/a&gt; — Hỏi chuyện đầu tư bằng lời thường, nhận lại nghiên cứu có thể kiểm chứng&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/sickn33/agentic-awesome-skills&quot;&gt;sickn33/agentic-awesome-skills&lt;/a&gt; — Tủ cẩm nang để AI viết code khỏi phải mò mẫm mỗi lần&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Thysrael/Horizon&quot;&gt;Thysrael/Horizon&lt;/a&gt; — Để AI đọc lướt cả đống tin, bạn chỉ đọc phần đáng đọc&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/immich-app/immich&quot;&gt;immich-app/immich&lt;/a&gt; — Kho ảnh và video của cả nhà, nằm trên máy chủ do bạn quản&lt;/li&gt;&lt;/ol&gt;</content>
+  </entry>
   <entry>
     <id>https://sontvwork.github.io/weekly-trending/2026-12-20/</id>
     <title>Top 10 GitHub Trending · 14/12 – 20/12/2026</title>

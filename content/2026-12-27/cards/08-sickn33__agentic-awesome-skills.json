@@ -1,0 +1,15 @@
+{
+  "repo": "sickn33/agentic-awesome-skills",
+  "tagline": "Tủ cẩm nang để AI viết code khỏi phải mò mẫm mỗi lần",
+  "summary": [
+    "📚 Một thư viện skill giúp coding agent (Claude Code, Codex, Cursor, Gemini CLI) làm việc theo cách lặp lại được, cần gì cài nấy",
+    "🧩 Mỗi skill là một file `SKILL.md`, như tờ hướng dẫn nghề cho một loại việc, từ review pull request đến lên kế hoạch đổi database",
+    "🔎 Kèm AAS Core để agent của bạn so sánh các skill và giải thích vì sao nó chọn",
+    "👀 Cho xem trước thay đổi khi cài, nhưng dự án cũng nói rõ: hợp lệ về cấu trúc chưa chắc đã an toàn"
+  ],
+  "use_cases": [
+    "🧭 Sắp giao agent một việc lạ như kiểm tra accessibility cho website: tìm và so sánh skill phù hợp trước khi làm",
+    "🎒 Bắt đầu dự án web, mobile hay DevOps: cài một gói skill chuyên môn thay vì tự viết hướng dẫn từ đầu"
+  ],
+  "refs": []
+}

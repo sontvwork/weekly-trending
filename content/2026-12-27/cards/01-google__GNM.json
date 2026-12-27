@@ -1,0 +1,16 @@
+{
+  "repo": "google/GNM",
+  "tagline": "Dựng đầu và cơ thể người 3D, chỉnh được bằng tham số",
+  "summary": [
+    "🧍 Một bộ mô hình người 3D giúp developer dựng khuôn mặt, cơ thể và nắn chỉnh chúng chỉ bằng các tham số",
+    "👁️ Phần đầu khá chi tiết: điều khiển được da, nhãn cầu, răng và lưỡi; toàn thân hiện mới là bản xem trước",
+    "📸 Đi kèm bộ công cụ biến ảnh thường hoặc video một camera thành mô hình đầu 3D có biểu cảm",
+    "📜 Giấy phép Apache 2.0, dùng được cho cả dự án thương mại lẫn phi thương mại"
+  ],
+  "use_cases": [
+    "🎥 Có video quay mặt bằng một camera và cần đầu 3D: dựng lại hình khối cùng biểu cảm từ đó",
+    "🎮 Làm avatar cho game hay ứng dụng XR: có sẵn nền đầu người để chỉnh dáng mặt và biểu cảm",
+    "🔬 Nghiên cứu thị giác máy tính hoặc đồ họa: dùng làm mô hình nền với NumPy, JAX, PyTorch hay TensorFlow"
+  ],
+  "refs": []
+}
