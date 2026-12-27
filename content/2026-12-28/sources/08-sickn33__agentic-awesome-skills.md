@@ -5,10 +5,10 @@
 - URL: https://github.com/sickn33/agentic-awesome-skills
 - Mô tả trên GitHub: 3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - Ngôn ngữ chính: Python
-- Tổng sao: 55275
+- Tổng sao: 55385
 - Sao tăng trong tuần: 3392
-- Fork: 7916
-- Lấy lúc (UTC): 2026-12-27T07:49:45Z
+- Fork: 7936
+- Lấy lúc (UTC): 2026-12-27T17:07:57Z
 - README: README.md (197156 ký tự, đã cắt còn 30000)
 
 ======== README (nguyên văn) ========

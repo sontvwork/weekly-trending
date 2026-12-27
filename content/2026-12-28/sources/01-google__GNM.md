@@ -5,10 +5,10 @@
 - URL: https://github.com/google/GNM
 - Mô tả trên GitHub: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 - Ngôn ngữ chính: Python
-- Tổng sao: 10294
+- Tổng sao: 10458
 - Sao tăng trong tuần: 7764
-- Fork: 950
-- Lấy lúc (UTC): 2026-12-27T07:49:45Z
+- Fork: 970
+- Lấy lúc (UTC): 2026-12-27T17:07:57Z
 - README: README.md (8780 ký tự)
 
 ======== README (nguyên văn) ========
