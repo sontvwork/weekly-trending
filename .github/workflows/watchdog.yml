@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@v7
       - name: Kiểm tra bản tin tuần này
         env:
-          GCHAT_WEBHOOK_URL: ${{ secrets.GCHAT_WEBHOOK_URL }}
+          GCHAT_ALERT_WEBHOOK_URL: ${{ secrets.GCHAT_ALERT_WEBHOOK_URL }}
           INPUT_DATE: ${{ inputs.date }}
         run: |
           # Chủ nhật gần nhất theo giờ VN (cron GitHub có thể trễ sang sáng thứ Hai).

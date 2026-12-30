@@ -52,7 +52,7 @@ jobs:
       - name: Báo lỗi Google Chat
         if: failure()
         env:
-          GCHAT_WEBHOOK_URL: ${{ secrets.GCHAT_WEBHOOK_URL }}
+          GCHAT_ALERT_WEBHOOK_URL: ${{ secrets.GCHAT_ALERT_WEBHOOK_URL }}
         run: |
           DATE="${DATE:-$(TZ=Asia/Ho_Chi_Minh date +%F)}"
           bash scripts/notify.sh failure "$DATE" crawl-actions \

@@ -27,7 +27,7 @@ GitHub Actions watchdog 20:49 tối Chủ nhật giờ VN: chưa có bản tin t
 | `scripts/render.py` + `theme/` | Renderer và template: trang danh sách, trang tuần, `feed.xml`, `404.html`, light/dark |
 | `scripts/publish.sh` | Cách duy nhất để commit/push; lỗi ở bước nào cũng gửi Google Chat |
 | `scripts/guard.sh` | Hàng rào: chỉ cho thay đổi `content/DATE/` + `site/`, không xoá (trừ tuần quá hạn), không lộ secret |
-| `scripts/notify.sh` | Google Chat webhook (`curl`), có `DRY_RUN=1` |
+| `scripts/notify.sh` | Google Chat webhook (`curl`): bản tin và tin lỗi đi 2 kênh riêng, có `DRY_RUN=1` |
 | `scripts/dev.sh` | Chạy lại từng bước ở local (`crawl`, `write`, `build`, `notify`): không commit, không push |
 | `scripts/fence.py` + `.claude/settings.json` | Hook rào trên cloud: chỉ ghi `content/`, `.cache/`; WebFetch chỉ GitHub |
 | `.claude/agents/repo-writer.md` | Sub-agent viết card cho 1 repo. **Văn phong của card nằm ở đây** |
@@ -41,6 +41,16 @@ GitHub Actions watchdog 20:49 tối Chủ nhật giờ VN: chưa có bản tin t
 ## Setup từ đầu
 
 ### 1. Google Chat incoming webhook
+Cần **2 webhook** ở 2 Space khác nhau:
+
+| Biến | Nhận gì | Space |
+|---|---|---|
+| `GCHAT_WEBHOOK_URL` | Bản tin hằng tuần | Nhóm của cả team |
+| `GCHAT_ALERT_WEBHOOK_URL` | Tin lỗi (🚨) | Riêng người vận hành |
+
+Thiếu biến nào thì tin của kênh đó không được gửi, và **không** chuyển sang kênh còn lại.
+
+Với mỗi Space:
 1. Mở Space nhận tin → bấm tên Space → **Apps & integrations** → **Webhooks** → **Add webhook**.
 2. Đặt tên rồi **Save**, copy URL (dạng `https://chat.googleapis.com/v1/spaces/.../messages?key=...&token=...`).
 3. URL này là **secret**. Chỉ lưu ở 3 nơi: env của cloud environment, GitHub secret và `.env.local` (local, đã gitignore). Tuyệt đối không commit.
@@ -50,7 +60,7 @@ GitHub Actions watchdog 20:49 tối Chủ nhật giờ VN: chưa có bản tin t
 2. Vào **Settings → Pages → Build and deployment → Source: GitHub Actions**. Sau đó vào **Actions → Deploy Pages → Run workflow** để deploy lần đầu. Lần push đầu tiên chạy trước khi Pages được bật nên sẽ fail; điều này bình thường.
 3. **Không** bật branch protection hay ruleset cho `main`. Nếu bật, routine sẽ bị từ chối push.
 4. Mọi commit trên `main` phải do chính bạn (`sontvwork`) author. Repo local đã đặt `user.email` là email noreply của `sontvwork`. Không merge PR của người khác vào `main`.
-5. Vào **Settings → Secrets and variables → Actions → New repository secret**, thêm `GCHAT_WEBHOOK_URL` = URL webhook. Workflow watchdog và crawl dùng secret này.
+5. Vào **Settings → Secrets and variables → Actions → New repository secret**, thêm `GCHAT_ALERT_WEBHOOK_URL` = URL webhook của kênh lỗi. Workflow watchdog và crawl chỉ gửi tin lỗi nên chỉ cần secret này.
 
 ### 3. Quyền GitHub cho routine
 Cài [Claude GitHub App](https://github.com/apps/claude) cho repo, hoặc chạy `/web-setup` trong Claude Code CLI.
@@ -72,7 +82,8 @@ Cloud environment `weekly-trending`:
   Kiểm tra: trong session của routine, chạy `curl -sI https://sontvwork.github.io/weekly-trending/` và phải nhận `HTTP/2 200` (`000` nghĩa là domain vẫn bị chặn).
 - **Environment variables**:
   ```
-  GCHAT_WEBHOOK_URL=<url webhook>
+  GCHAT_WEBHOOK_URL=<url webhook kênh team>
+  GCHAT_ALERT_WEBHOOK_URL=<url webhook kênh lỗi>
   WT_FENCE=1
   ```
   `WT_FENCE=1` bật hook rào (`scripts/fence.py`): chỉ cho ghi `content/` và `.cache/`, WebFetch chỉ tới GitHub. ⚠️ Ai dùng chung environment này đều đọc được các biến trên, nên hãy giữ environment ở chế độ riêng tư.
@@ -85,13 +96,13 @@ Lịch đặt đúng giờ chẵn có thể chạy trễ vài phút. Ngày của
 1. Vào **Actions → Crawl → Run workflow**. Workflow sẽ tạo (hoặc cập nhật) branch `trending-data` chứa `content/<hôm nay>/`. Workflow cần quyền ghi (`permissions: contents: write` đã khai báo trong file); nếu push bị từ chối, vào **Settings → Actions → General → Workflow permissions** chọn **Read and write permissions**.
 2. Trên trang routine, bấm **Run now** và nhập text `dry-run`. Routine sẽ chạy đủ import → viết → build → guard nhưng **không push**, và tin Google Chat chỉ được in ra. Mở session của run để đọc transcript. `import` chỉ nhận dữ liệu của **hôm nay** (giờ VN), nên bước 1 phải chạy cùng ngày.
 3. Bấm **Run now** không kèm text để publish thật. Bản tin sẽ mang ngày chạy, nhãn tuần là 7 ngày tính tới ngày đó, và tồn tại 20 tuần. Muốn bản tin đầu tiên rơi vào Chủ nhật thì cứ chờ lịch.
-4. Vào **Actions → Watchdog → Run workflow** để thử đường báo lỗi: nếu tuần đó chưa có bản tin, Google Chat sẽ nhận tin `watchdog`.
+4. Vào **Actions → Watchdog → Run workflow** để thử đường báo lỗi: nếu tuần đó chưa có bản tin, kênh lỗi sẽ nhận tin `watchdog`.
 
 Lưu ý: chấm xanh trong danh sách run chỉ có nghĩa là session không gặp lỗi hạ tầng. Kết quả thật nằm trong transcript và tin Google Chat.
 
 ## Chạy ở local (macOS/Linux, Python ≥ 3.9)
 ```bash
-printf 'GCHAT_WEBHOOK_URL=%s\n' '<url>' > .env.local && chmod 600 .env.local   # bỏ bước này thì notify luôn dry-run
+printf 'GCHAT_WEBHOOK_URL=%s\nGCHAT_ALERT_WEBHOOK_URL=%s\n' '<url-team>' '<url-lỗi>' > .env.local && chmod 600 .env.local   # bỏ bước này thì notify luôn dry-run
 DATE=$(TZ=Asia/Ho_Chi_Minh date +%F)
 bash scripts/dev.sh "$DATE" crawl..notify   # crawl → viết (claude -p, 10 sub-agent) → build → notify dry-run
 bash scripts/dev.sh "$DATE" write..notify   # đổi văn phong: viết lại từ dữ liệu đã crawl, không crawl lại

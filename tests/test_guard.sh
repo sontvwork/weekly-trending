@@ -77,6 +77,10 @@ reset; new_issue; printf '🔥 %s\n' "$hook" >> "content/$NEW/highlights.txt"
 expect "lộ URL webhook" 3 "nội dung chứa giá trị \$GCHAT_WEBHOOK_URL" \
   env GCHAT_WEBHOOK_URL="$hook" bash scripts/guard.sh worktree "$NEW"
 
+reset; new_issue; printf '🔥 %s\n' "$hook" >> "content/$NEW/highlights.txt"
+expect "lộ URL webhook kênh lỗi" 3 "nội dung chứa giá trị \$GCHAT_ALERT_WEBHOOK_URL" \
+  env GCHAT_ALERT_WEBHOOK_URL="$hook" bash scripts/guard.sh worktree "$NEW"
+
 reset; new_issue
 expect "DATE ở tương lai thì cấm xoá" 3 "xoá file: content/$OLD/" bash scripts/guard.sh worktree 2099-01-01
 

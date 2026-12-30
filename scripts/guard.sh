@@ -16,7 +16,7 @@ cd "$ROOT"
 source config/weekly.env
 if [[ -f .env.local ]]; then set -a; source .env.local; set +a; fi
 
-SECRET_VARS=(GCHAT_WEBHOOK_URL GH_TOKEN GITHUB_TOKEN ANTHROPIC_API_KEY)
+SECRET_VARS=(GCHAT_WEBHOOK_URL GCHAT_ALERT_WEBHOOK_URL GH_TOKEN GITHUB_TOKEN ANTHROPIC_API_KEY)
 DATE_RE='^[0-9]{4}-[0-9]{2}-[0-9]{2}$'
 DATED_RE='^(content|site)/([0-9]{4}-[0-9]{2}-[0-9]{2})/'
 MAX_BYTES=1048576
